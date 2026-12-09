@@ -1,0 +1,15 @@
+.mobile-tab-menu {
+	&--logged-in {
+		border-radius: 0;
+
+		@if $boxShadow {
+			box-shadow: 0 12px 20px 20px rgba($darkColor, 0.15);
+		}
+	}
+
+	&__share-modal {
+		h3 {
+			@include h5;
+		}
+	}
+}

@@ -1,0 +1,194 @@
+{
+    "uuid": "e8411177-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/blog",
+    "title": "Blog • {{campaign.name}}",
+    "internalTitle": "Campaign Blog",
+    "name": "blog",
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "919bc009-c7df-40f7-951d-d1f8f358cd56",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 90,
+                    "verticalMobile": 50
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    },
+                    "fadeDirection": "custom",
+                    "fadeAngle": 250,
+                    "fadeDistance": 35
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "bf2ff307-87cf-42d6-85ee-1f9dd86e09b2",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "left"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Our Blog",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": 160,
+                            "topMobile": 160
+                        }
+                    }
+                },
+                {
+                    "uuid": "06bc5e45-ca63-46b6-8bbf-ea9d7b9d21d7",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": []
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "df45bd9f-0f3e-4a7e-bba2-b2e8252fee9d",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": null,
+                    "verticalMobile": 20,
+                    "gutterMobile": 10,
+                    "gutterTablet": 20
+                },
+                "background": {
+                    "color": "#ffffff",
+                    "textColor": "#000000",
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                },
+                "customClass": ""
+            },
+            "cells": [
+                {
+                    "uuid": "55fcf13a-8e6a-4597-9705-91824ed55c7a",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 12,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyPostFeed",
+                                        "editable": {
+                                            "profile": {
+                                                "value": "current"
+                                            },
+                                            "direction": {
+                                                "value": "horizontal"
+                                            },
+                                            "limit": {
+                                                "value": "5"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": -50,
+                            "bottom": 60,
+                            "bottomTablet": 40,
+                            "bottomMobile": 0,
+                            "topMobile": null
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": null,
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": false,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

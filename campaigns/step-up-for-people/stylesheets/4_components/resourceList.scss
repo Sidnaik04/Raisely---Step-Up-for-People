@@ -1,0 +1,33 @@
+.resource-list {
+	&--slider {
+		@if global-variable-exists(hasBoxShadow) and $hasBoxShadow {
+			$verticalOffset: 20px;
+
+			padding-top: #{$verticalOffset};
+
+			@include respond-to('mobile', true) {
+				padding-top: 0;
+			}
+
+			.horizontal-scroll__track {
+				padding-top: #{$verticalOffset};
+				padding-bottom: #{$verticalOffset};
+				margin-top: -#{$verticalOffset * 2};
+				margin-bottom: -#{$verticalOffset};
+
+				@include respond-to('mobile', true) {
+					padding: #{$verticalOffset};
+					margin: -#{$verticalOffset};
+				}
+			}
+		}
+	}
+
+	&--collapsed .horizontal-scroll__track {
+		@include respond-to('mobile', true) {
+			@if global-variable-exists(hasBoxShadow) and $hasBoxShadow {
+				margin-bottom: 0;
+			}
+		}
+	}
+}

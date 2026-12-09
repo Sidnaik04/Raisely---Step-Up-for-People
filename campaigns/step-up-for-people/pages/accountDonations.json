@@ -1,0 +1,349 @@
+{
+    "uuid": "e8411172-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/account/donations",
+    "title": "My Donations • {{campaign.name}}",
+    "internalTitle": "My Account | Donations",
+    "name": "accountDonations",
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "07435f16-8e32-492c-a13a-516f0378b088",
+            "data": {
+                "spacing": {
+                    "gutter": 20,
+                    "vertical": 30,
+                    "gutterTablet": 15,
+                    "gutterMobile": 12.5,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    }
+                },
+                "customClass": "row--inset",
+                "hideOnMobile": true
+            },
+            "cells": [
+                {
+                    "uuid": "23d7aec0-1a84-44b3-b454-e842e195b796",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 140
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Your Donations",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "fa6fa56e-4d0d-4b0b-9fd0-5a67e94808f7",
+            "data": {
+                "spacing": {
+                    "gutter": 20,
+                    "vertical": 30,
+                    "gutterTablet": 15,
+                    "gutterMobile": 12.5,
+                    "verticalMobile": 0
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0,
+                    "responsive": {
+                        "desktop": {
+                            "url": null
+                        }
+                    }
+                },
+                "customClass": "",
+                "hideOnDesktop": true,
+                "hideOnTablet": true
+            },
+            "cells": [
+                {
+                    "uuid": "5825177c-0bcf-4c9c-999e-8c82cc0cc35b",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 140
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 40
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Your Donations",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "ed92629d-e97f-46f9-a99b-40462dfb9194",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 40,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": "#ffffff",
+                    "textColor": "#000000",
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "09aac567-fd06-4ab8-a345-58daf1467d2f",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": "primary"
+                                            },
+                                            "bgColor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Regular Donations",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyRegularDonationFeed",
+                                        "editable": {
+                                            "theme": {
+                                                "value": "default"
+                                            },
+                                            "tileSize": {
+                                                "value": "medium"
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": 30
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": "primary"
+                                            },
+                                            "topMargin": {
+                                                "value": 30
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 20
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Past Donations",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyDonationStream",
+                                        "editable": {
+                                            "profile": {
+                                                "value": "user-donations"
+                                            },
+                                            "direction": {
+                                                "value": "vertical"
+                                            },
+                                            "limit": {
+                                                "value": 5
+                                            },
+                                            "sort": {
+                                                "value": "createdAt"
+                                            },
+                                            "order": {
+                                                "value": "desc"
+                                            },
+                                            "disableThankYou": {
+                                                "value": true
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": "loggedIn",
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": true,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

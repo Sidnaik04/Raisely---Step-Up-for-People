@@ -1,0 +1,508 @@
+{
+    "uuid": "e841388d-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/signup",
+    "title": "Sign Up • {{campaign.name}}",
+    "internalTitle": "Sign Up",
+    "name": "signup",
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "5de3b2c0-2410-4b0c-875d-c0484b6ded1a",
+            "data": {
+                "spacing": {
+                    "gutter": 20,
+                    "vertical": 30,
+                    "gutterTablet": 15,
+                    "gutterMobile": 12.5,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": "#020f25",
+                    "textColor": "#ffffff",
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    }
+                },
+                "customClass": "row--inset",
+                "hideOnMobile": true
+            },
+            "cells": [
+                {
+                    "uuid": "7ee32697-c4ff-4c98-97aa-a1f32cdbc524",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 100
+                                            },
+                                            "bottomMargin": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Sign Up",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 5
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": 60
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Start your campaign today. All we need is your name, email, and some other key details then we'll take you to your fundraising dashboard.",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "a25486ee-4382-4418-bc84-577b4662b7a3",
+            "data": {
+                "spacing": {
+                    "gutter": 20,
+                    "vertical": null,
+                    "gutterTablet": 15,
+                    "gutterMobile": 12.5,
+                    "verticalMobile": null
+                },
+                "background": {
+                    "color": null,
+                    "textColor": "#ffffff",
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": null,
+                    "responsive": {
+                        "desktop": {
+                            "url": null
+                        }
+                    }
+                },
+                "customClass": "row--inset",
+                "hideOnDesktop": true,
+                "hideOnTablet": true
+            },
+            "cells": [
+                {
+                    "uuid": "f1e1f03b-0a4e-48d0-9809-dd64e9e19a5c",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 100
+                                            },
+                                            "bottomMargin": {
+                                                "value": null
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 80
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Sign Up",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 5
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": null
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 25
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Get started with your own fundraising profile by signing up below",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "b3d43e68-2c78-4584-a2e6-20d2eb4e44cf",
+            "data": {
+                "spacing": {
+                    "gutter": 60,
+                    "vertical": null,
+                    "gutterTablet": 15,
+                    "gutterMobile": 0
+                },
+                "background": {
+                    "color": "#ffffff",
+                    "textColor": "#090404",
+                    "url": null,
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 22
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "8e0442e7-8da6-4aeb-a1ad-887cc95da786",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselySignupFormV4",
+                                        "editable": {
+                                            "profileTypesTitle": {
+                                                "value": "How would you like to participate?"
+                                            },
+                                            "individualTitle": {
+                                                "value": "Fundraise as an individual"
+                                            },
+                                            "individualDescription": {
+                                                "value": "Fundraise on your own, or join a team/organisation"
+                                            },
+                                            "teamTitle": {
+                                                "value": "Start a team"
+                                            },
+                                            "teamDescription": {
+                                                "value": "Get your squad together and fundraise as your own team or for your organisation"
+                                            },
+                                            "orgTitle": {
+                                                "value": "Register your organisation"
+                                            },
+                                            "orgDescription": {
+                                                "value": "Bring your employees together and show your support as an organisation"
+                                            },
+                                            "enableExerciseGoal": {
+                                                "value": false
+                                            },
+                                            "exerciseTitle": {
+                                                "value": "Choose your activity goal"
+                                            },
+                                            "exerciseDescription": {
+                                                "value": "Choose a goal from the list below"
+                                            },
+                                            "accountTitle": {
+                                                "value": "Your account"
+                                            },
+                                            "enableFacebook": {
+                                                "value": true
+                                            },
+                                            "passwordLength": {
+                                                "value": 6
+                                            },
+                                            "accountButton": {
+                                                "value": "Next"
+                                            },
+                                            "enableTickets": {
+                                                "value": false
+                                            },
+                                            "ticketSelectTitle": {
+                                                "value": "Select your tickets"
+                                            },
+                                            "ticketSelectDescription": {
+                                                "value": "Choose a ticket below"
+                                            },
+                                            "ticketSelectButton": {
+                                                "value": "Next"
+                                            },
+                                            "ticketHolderTitle": {
+                                                "value": "Attendee details"
+                                            },
+                                            "ticketHolderButton": {
+                                                "value": "Next"
+                                            },
+                                            "enableIndividuals": {
+                                                "value": true
+                                            },
+                                            "enableTeams": {
+                                                "value": true
+                                            },
+                                            "enableOrgs": {
+                                                "value": false
+                                            },
+                                            "enableGoalStep": {
+                                                "value": true
+                                            },
+                                            "avoidDefaultNames": {
+                                                "value": false
+                                            },
+                                            "profileTitle": {
+                                                "value": "Your profile"
+                                            },
+                                            "teamProfileTitle": {
+                                                "value": "Your team profile"
+                                            },
+                                            "organisationProfileTitle": {
+                                                "value": "Your organisation profile"
+                                            },
+                                            "profileGoalsTitle": {
+                                                "value": "Choose your fundraising goal"
+                                            },
+                                            "teamGoalsTitle": {
+                                                "value": "Your team's fundraising goal"
+                                            },
+                                            "organisationGoalsTitle": {
+                                                "value": "Your organisation's fundraising goal"
+                                            },
+                                            "completeButton": {
+                                                "value": "Complete registration"
+                                            },
+                                            "alphabeticalProfileSearch": {
+                                                "value": false
+                                            },
+                                            "enableDonation": {
+                                                "value": true
+                                            },
+                                            "paymentDonationTitle": {
+                                                "value": "Kickstart your fundraising"
+                                            },
+                                            "donationButton": {
+                                                "value": "Next"
+                                            },
+                                            "paymentTitle": {
+                                                "value": "Payment details"
+                                            },
+                                            "paymentDescription": {
+                                                "value": ""
+                                            },
+                                            "paymentButton": {
+                                                "value": "Complete registration"
+                                            },
+                                            "disablePrompt": {
+                                                "value": false
+                                            },
+                                            "enableMobileFullscreen": {
+                                                "value": true
+                                            },
+                                            "enableMultipleSignups": {
+                                                "value": false
+                                            },
+                                            "topMargin": {
+                                                "value": -48
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {
+                                        "editable": {
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 30
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Already signed up? ",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "inline",
+                                            "type": "link",
+                                            "data": {
+                                                "href": "/login?to=/signup"
+                                            },
+                                            "nodes": [
+                                                {
+                                                    "object": "text",
+                                                    "leaves": [
+                                                        {
+                                                            "object": "leaf",
+                                                            "text": "Log in instead >",
+                                                            "marks": []
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "bottom": 40,
+                            "bottomMobile": 0
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": null,
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": true,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

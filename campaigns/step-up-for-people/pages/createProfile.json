@@ -1,0 +1,204 @@
+{
+    "uuid": "e8413880-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/create/:type",
+    "title": "Create Team • {{campaign.name}}",
+    "internalTitle": "Create Team",
+    "name": "createProfile",
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "76b9f6b7-f41f-4b1e-b1f0-9ae39165e785",
+            "data": {
+                "spacing": {
+                    "gutter": 55,
+                    "vertical": 30,
+                    "gutterTablet": 10,
+                    "gutterMobile": 12.5,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    }
+                },
+                "customClass": "row--inset"
+            },
+            "cells": [
+                {
+                    "uuid": "7ad12762-bb2d-482b-befe-9db80c430164",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 140
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Create a team",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 5
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Get started by creating your team page. You can invite your friends or family later",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "72f390dc-5d1b-46f7-a82d-5c4c372f948c",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 40
+                },
+                "background": {
+                    "color": "#ffffff",
+                    "textColor": "#000000",
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "169352de-f7a1-4239-bc27-89d273b7b92d",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyCreateProfileForm",
+                                        "editable": {
+                                            "profile": {
+                                                "value": "auto"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": "profileCreate",
+    "condition": "loggedIn",
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": true,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

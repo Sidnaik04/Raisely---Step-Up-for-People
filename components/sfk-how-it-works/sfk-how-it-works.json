@@ -1,0 +1,52 @@
+{
+    "fields": [
+        {
+            "id": "eyebrow",
+            "type": "text",
+            "label": "Eyebrow",
+            "default": "Getting started"
+        },
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Section heading",
+            "default": "How Swim for Kids works"
+        },
+        {
+            "id": "intro",
+            "type": "textarea",
+            "label": "Intro text"
+        },
+        {
+            "id": "step1Title",
+            "type": "text",
+            "label": "Step 1 title"
+        },
+        {
+            "id": "step1Text",
+            "type": "textarea",
+            "label": "Step 1 text"
+        },
+        {
+            "id": "step2Title",
+            "type": "text",
+            "label": "Step 2 title"
+        },
+        {
+            "id": "step2Text",
+            "type": "textarea",
+            "label": "Step 2 text"
+        },
+        {
+            "id": "step3Title",
+            "type": "text",
+            "label": "Step 3 title"
+        },
+        {
+            "id": "step3Text",
+            "type": "textarea",
+            "label": "Step 3 text"
+        }
+    ],
+    "uuid": "ff409fb0-bb02-11f1-b6f8-af9f05a6b3f5"
+}

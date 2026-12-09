@@ -1,0 +1,76 @@
+.postfeed {
+	// 'Add a post' button
+	+ .modal__button .button--primary {
+		@include button-size('small');
+
+		@include respond-to('smallMobile', true) {
+			margin-top: 0.5em;
+			width: 100%;
+		}
+	}
+
+	.post {
+		height: 100%;
+	}
+
+	&__is-empty {
+		@include border-radius;
+		background: set-color-lightness($primaryColor, 95);
+
+		&:last-child {
+			margin-bottom: 0;
+		}
+	}
+
+	&--direction-horizontal {
+		// collapse to two columns when at larger screens
+		@include respond-to('tablet', true) {
+			.paginated-items {
+				margin: 0 -0.75rem;
+
+				.postfeed__item {
+					margin: 0 0.75rem 1.75rem;
+					width: calc(50% - 1.5rem);
+				}
+			}
+		}
+
+		@include respond-to('mobile', true) {
+			.page--is-editor & {
+				margin-bottom: 0;
+			}
+
+			.paginated-items {
+				margin: 0;
+
+				.postfeed__item {
+					margin: 0 0 15px;
+					width: 100%;
+
+					&:last-child {
+						margin-bottom: 0;
+					}
+				}
+			}
+		}
+	}
+
+	&--direction-vertical {
+		// collapse to two columns when at larger screens
+		.col--9 &,
+		.col--10 &,
+		.col--11 &,
+		.col--12 & {
+			@include respond-to('min-mobile', true) {
+				.paginated-items {
+					margin: 0 -0.75rem;
+
+					.postfeed__item {
+						margin: 0 0.75rem 1.75rem;
+						width: calc(50% - 1.5rem);
+					}
+				}
+			}
+		}
+	}
+}

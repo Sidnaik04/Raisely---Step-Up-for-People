@@ -1,0 +1,103 @@
+.row,
+.col,
+.block {
+	&--overlap {
+		position: relative;
+		z-index: 1;
+	}
+}
+
+.row {
+	&--inset {
+		@if global-variable-exists(hasRowInset) and $hasRowInset {
+			max-width: calc(100% - #{$rowInsetGutter * 2});
+			margin-left: $rowInsetGutter;
+
+			@include respond-to('tablet') {
+				max-width: unset;
+				margin-left: 0;
+			}
+
+			@if global-variable-exists(hasRoundedCorners) and $hasRoundedCorners
+			{
+				& {
+					@include border-radius('large');
+
+					@include respond-to('mobile') {
+						@include border-radius;
+					}
+
+					.row__bg {
+						border-radius: inherit;
+					}
+				}
+
+				// is the first row
+				.page--is-client &:first-of-type:not(footer),
+				.page--is-editor &.row--0 {
+					border-top-left-radius: 0;
+					border-top-right-radius: 0;
+				}
+
+				// is the first footer row
+				&.row__layout--footer {
+					border-bottom-left-radius: 0;
+					border-bottom-right-radius: 0;
+				}
+
+				&.row__layout--footer + &.row__layout--footer {
+					border-radius: 0;
+				}
+			}
+		}
+	}
+
+	&--overlap-top {
+		position: relative;
+
+		&:after {
+			content: '';
+			position: absolute;
+			right: 0;
+			bottom: 100%;
+			left: 0;
+			height: 3.5rem;
+			background-color: inherit;
+			z-index: -1;
+		}
+	}
+
+	&--overlap-bottom {
+		position: relative;
+
+		&:before {
+			content: '';
+			position: absolute;
+			top: 100%;
+			right: 0;
+			left: 0;
+			height: 3.5rem;
+			background-color: inherit;
+		}
+	}
+
+	&--width-medium .row__container {
+		max-width: 1100px;
+	}
+
+	&--width-small .row__container {
+		max-width: 1000px;
+	}
+}
+
+.col {
+	&--overlap {
+		.page--is-editor & .col__container {
+			pointer-events: none;
+
+			[class*='BlockWrapperContainer'] {
+				pointer-events: all;
+			}
+		}
+	}
+}

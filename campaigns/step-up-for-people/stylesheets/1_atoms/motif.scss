@@ -1,0 +1,66 @@
+@mixin motif-styles($size, $color) {
+	content: '';
+	font-size: $size;
+	width: 1em;
+	height: 1em;
+	border: get-theme-border-width() solid $color;
+	border-radius: 50%;
+	pointer-events: none;
+	display: inline-block;
+	box-sizing: border-box;
+	@content;
+}
+
+@mixin motif($size: 8px, $color: $primaryColor, $after: false) {
+	@if global-variable-exists(hasMotif) and $hasMotif {
+		@if $after {
+			&:after {
+				@include motif-styles($size, $color) {
+					@content;
+				}
+			}
+		} @else {
+			&:before {
+				@include motif-styles($size, $color) {
+					@content;
+				}
+			}
+		}
+	}
+}
+
+@mixin background-motif($size: 1em, $color: white) {
+	@if global-variable-exists(hasMotif) and $hasMotif {
+		z-index: 1;
+
+		&:before {
+			content: '';
+
+			position: absolute;
+			z-index: -1;
+			top: calc(50% - 0.5em);
+			left: calc(50% - 0.5em);
+
+			font-size: $size;
+			width: 1em;
+			height: 1em;
+			border-radius: 50%;
+			border: calc(#{get-theme-border-width()} * 1.75) solid $color;
+			box-sizing: border-box;
+		}
+	}
+}
+
+@mixin remove-motif($after: false) {
+	@if global-variable-exists(hasMotif) and $hasMotif {
+		@if $after {
+			&:after {
+				content: none;
+			}
+		} @else {
+			&:before {
+				content: none;
+			}
+		}
+	}
+}

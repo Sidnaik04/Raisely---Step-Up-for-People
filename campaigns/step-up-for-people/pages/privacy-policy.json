@@ -1,0 +1,726 @@
+{
+    "uuid": "e8413889-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/privacy-policy",
+    "title": "Privacy Policy • {{campaign.name}}",
+    "internalTitle": "Privacy Policy",
+    "name": null,
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "a17c3449-1891-4488-9911-b73054009bbc",
+            "data": {
+                "spacing": {
+                    "gutter": null,
+                    "vertical": 30,
+                    "gutterTablet": 15,
+                    "gutterMobile": 10,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    }
+                },
+                "customClass": "row--inset",
+                "hideOnMobile": false
+            },
+            "cells": [
+                {
+                    "uuid": "d2631a5f-4f6b-42b8-88bd-d9dcba1513d8",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 140
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 0
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Privacy Policy",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "abe7a74b-ff79-462c-bb8f-dcfeb7a59f90",
+            "data": {
+                "spacing": {
+                    "gutter": null,
+                    "vertical": 40,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "9bd49014-7ae7-4066-a427-48ede375e111",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 5
+                                            },
+                                            "color": {
+                                                "value": "primary-darker"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": 0
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. At hoc in eo M. Deprehensus omnem poenam contemnet. Cupiditates non Epicuri divisione finiebat, sed sua satietate.Lorem ipsum dolor sit amet, consectetur adipiscing el",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "dcc20724-f7b2-4aaf-9f43-1b0fdc93fdcb",
+            "data": {
+                "spacing": {
+                    "gutter": 40,
+                    "vertical": 40,
+                    "verticalMobile": 25,
+                    "gutterMobile": 10
+                },
+                "background": {
+                    "color": "primary-superLight",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "c9d607bc-96cf-4c1c-8d62-e84e4196f6f6",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": "primary"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Info We Collect",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. At hoc in eo M. Deprehensus omnem poenam contemnet. Cupiditates non Epicuri divisione finiebat, sed sua satietate.  Putabam equidem satis, inquit, me dixisse. Videamus animi partes, quarum est conspectus illustrior; Istic sum, inquit. Explanetur igitur.",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Esse enim, nisi eris, non potes. Sed virtutem ipsam inchoavit, nihil amplius. Non potes, nisi retexueris illa. Hoc ipsum elegantius poni meliusque potuit. Duo Reges: constructio interrete. Istam voluptatem perpetuam quis potest praestare sapienti?",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Non potes, nisi retexueris illa. Hoc ipsum elegantius poni meliusque potuit. Duo Reges: constructio interrete. Istam voluptatem perpetuam quis potest praestare sapienti?",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Qui convenit? Quamquam tu hanc copiosiorem etiam soles dicere. Sequitur disserendi ratio cognitioque naturae; Est enim effectrix multarum et magnarum voluptatum. Sed in rebus apertissimis nimium longi sumus. Quis hoc dicit? Facillimum id quidem est, inquam. Tum Torquatus: Prorsus, inquit, assentior.",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "54aba732-7783-43cf-b6db-4b6eed1ee4cb",
+            "data": {
+                "spacing": {
+                    "gutter": 40,
+                    "vertical": 40,
+                    "verticalMobile": 25,
+                    "gutterMobile": 10
+                },
+                "background": {
+                    "color": "primary-darker",
+                    "textColor": "#ffffff",
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "e8fb1c66-ae75-4131-b8f7-860f2dc19a2c",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": "primary-superLight"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "How we use Your Info",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Conferam tecum, quam cuique verso rem subicias; Primum quid tu dicis breve? Sed residamus, inquit, si placet. Aliter enim explicari, quod quaeritur, non potest. Duo Reges: constructio interrete.",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Laboro autem non sine causa; Inde igitur, inquit, ordiendum est. Mihi, inquam, qui te id ipsum rogavi? Videamus animi partes, quarum est conspectus illustrior; Nam de isto magna dissensio est. Avaritiamne minuis?",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Ille enim occurrentia nescio quae comminiscebatur; Videamus igitur sententias eorum, tum ad verba redeamus. Sed in rebus apertissimis nimium longi sumus. Prioris generis est docilitas, memoria;",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Sed quot homines, tot sententiae; Proclivi currit oratio. Sed in rebus apertissimis nimium longi sumus. Honesta oratio, Socratica, Platonis etiam. Falli igitur possumus. Sed in rebus apertissimis nimium longi sumus.  ",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "2891c280-326b-4931-932f-43c93593708b",
+            "data": {
+                "spacing": {
+                    "gutter": 40,
+                    "vertical": 40,
+                    "verticalMobile": 25,
+                    "gutterMobile": 10
+                },
+                "background": {
+                    "color": "secondary-superLight",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "ffe2d8cc-70e0-4abc-89be-17b88247ea70",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": "secondary"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Marketing and Communications",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Quod cum dixissent, ille contra. Tum Torquatus: Prorsus, inquit, assentior; Sed quod proximum fuit non vidit. Praeclarae mortes sunt imperatoriae; Haec dicuntur inconstantissime. Hoc tu nunc in illo probas. Sed ad rem redeamus;",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Sed vos squalidius, illorum vides quam niteat oratio. Magna laus. Satis est ad hoc responsum. Facillimum id quidem est, inquam. Confecta res esset. Qui-vere falsone, quaerere mittimus-dicitur oculis se privasse;",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Quid dubitas igitur mutare principia naturae? Quis Aristidem non mortuum diligit? Graece donan, Latine voluptatem vocant. Oratio me istius philosophi non offendit;",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Duo Reges: constructio interrete. Quis enim redargueret? Sed fortuna fortis; Ne discipulum abducam, times. Non est igitur voluptas bonum. Quamquam tu hanc copiosiorem etiam soles dicere. ",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": null,
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": false,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

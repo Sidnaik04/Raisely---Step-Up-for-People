@@ -1,0 +1,29 @@
+.col {
+	&__container {
+		@include border-radius;
+
+		.col--top & {
+			border-bottom-right-radius: 0;
+			border-bottom-left-radius: 0;
+		}
+
+		.col--bottom & {
+			border-top-right-radius: 0;
+			border-top-left-radius: 0;
+		}
+
+		[class*='col--border-'] & {
+			border: get-theme-border-width() solid;
+			border-color: inherit;
+		}
+	}
+}
+
+// .block {
+
+// }
+
+.page--is-editor [class*='BlockWrapperContainer'],
+.raisely-blockwrapper {
+	@include border-radius();
+}

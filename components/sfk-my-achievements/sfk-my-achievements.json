@@ -1,0 +1,22 @@
+{
+    "fields": [
+        {
+            "id": "eyebrow",
+            "type": "text",
+            "label": "Eyebrow",
+            "default": "Dashboard"
+        },
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading",
+            "default": "My Achievements"
+        },
+        {
+            "id": "intro",
+            "type": "textarea",
+            "label": "Intro text (optional)"
+        }
+    ],
+    "uuid": "99669e70-bbb5-11f1-9370-ab7b6888f78a"
+}

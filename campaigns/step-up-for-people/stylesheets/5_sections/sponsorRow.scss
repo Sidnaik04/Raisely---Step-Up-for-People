@@ -1,0 +1,8 @@
+.row--sponsors {
+	// add border to sponsor row if the previous row
+	// does not have a background color, or is white
+	.row__layout--section:not([style*='background-color:']) + &,
+	.row__layout--section[style*='background-color: rgb(255, 255, 255);'] + & {
+		border-top: get-theme-border-width() solid $primarySuperLight;
+	}
+}

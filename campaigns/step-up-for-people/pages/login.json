@@ -1,0 +1,318 @@
+{
+    "uuid": "e8413887-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/login",
+    "title": "Log In • {{campaign.name}}",
+    "internalTitle": "Log In",
+    "name": "login",
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "e2cfcd38-1496-4959-97a0-a2070b44330a",
+            "data": {
+                "spacing": {
+                    "gutter": 50,
+                    "vertical": 20,
+                    "verticalMobile": 25,
+                    "gutterTablet": 30
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    },
+                    "fadeDirection": "none",
+                    "fadeAngle": 185,
+                    "fadeDistance": 64
+                },
+                "hideOnMobile": true
+            },
+            "cells": [
+                {
+                    "uuid": "ef564ec4-8e1d-4d2c-b438-9076efa9f491",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Log in",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 5
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Log in to your fundraising dashboard to share, track and manage your campaign.",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": 130
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "b375d20b-e3ea-4c4a-bae3-4207c260f6b2",
+            "data": {
+                "spacing": {
+                    "gutter": 20,
+                    "vertical": 30,
+                    "gutterTablet": 15,
+                    "gutterMobile": 12.5,
+                    "verticalMobile": 5
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": null
+                        }
+                    }
+                },
+                "customClass": "",
+                "hideOnMobile": false,
+                "hideOnTablet": true,
+                "hideOnDesktop": true
+            },
+            "cells": [
+                {
+                    "uuid": "9cdda38d-0e75-41fe-aa4c-bc21fc01b224",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 40
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Log in",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 5
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Log in to your dashboard to manage your fundraising campaigns.",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "765dc1f5-2292-40c5-8c24-67acfa40bef7",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 60,
+                    "verticalMobile": 0,
+                    "verticalTablet": 40
+                },
+                "background": {
+                    "color": "#ffffff",
+                    "textColor": "#000000",
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "e7b79836-1db8-4b59-8330-e0fbee7facb6",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyLoginForm",
+                                        "editable": {
+                                            "topMargin": {
+                                                "value": null
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 0
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 25
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": "loggedOut",
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": true,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

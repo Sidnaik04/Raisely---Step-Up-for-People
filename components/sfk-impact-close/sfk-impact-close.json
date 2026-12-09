@@ -1,0 +1,40 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading",
+            "default": "You make it possible"
+        },
+        {
+            "id": "text",
+            "type": "textarea",
+            "label": "Body text"
+        },
+        {
+            "id": "primaryLabel",
+            "type": "text",
+            "label": "Primary button label",
+            "default": "Register Now"
+        },
+        {
+            "id": "primaryUrl",
+            "type": "text",
+            "label": "Primary button URL",
+            "default": "/signup"
+        },
+        {
+            "id": "secondaryLabel",
+            "type": "text",
+            "label": "Secondary button label",
+            "default": "Donate"
+        },
+        {
+            "id": "secondaryUrl",
+            "type": "text",
+            "label": "Secondary button URL",
+            "default": "/donate"
+        }
+    ],
+    "uuid": "0bac4010-bb03-11f1-9adf-a7d0d4931f6c"
+}

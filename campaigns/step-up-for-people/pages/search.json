@@ -1,0 +1,214 @@
+{
+    "uuid": "e841388c-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/search",
+    "title": "Search • {{campaign.name}}",
+    "internalTitle": "Search",
+    "name": "search",
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "5de11198-5f49-4cf0-8ebf-b18af5565730",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 60,
+                    "verticalMobile": 50
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    },
+                    "fadeDirection": "none",
+                    "fadeAngle": 185,
+                    "fadeDistance": 45
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "62f5acc3-a77b-444d-9e5a-2d65c2bfb424",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Find a fundraiser",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": 130
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "9f911bb8-8777-47ea-b156-2018fec947bc",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": null
+                },
+                "background": {
+                    "color": null,
+                    "textColor": "#000000",
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "e4cdfd98-f486-41aa-a35f-314f3c7ae487",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyProfileSearch",
+                                        "editable": {
+                                            "searchLabel": {
+                                                "value": "Search for individuals and teams:"
+                                            },
+                                            "type": {
+                                                "value": ""
+                                            },
+                                            "limit": {
+                                                "value": 6
+                                            },
+                                            "sort": {
+                                                "value": "total"
+                                            },
+                                            "order": {
+                                                "value": "desc"
+                                            },
+                                            "filter": {
+                                                "value": []
+                                            },
+                                            "hideInitialResults": {
+                                                "value": false
+                                            },
+                                            "topMargin": {
+                                                "value": -64
+                                            },
+                                            "padding": {
+                                                "value": {
+                                                    "top": 25,
+                                                    "bottom": 25,
+                                                    "left": 25,
+                                                    "right": 25
+                                                }
+                                            },
+                                            "bgColor": {
+                                                "value": "#ffffff"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "bottom": 70,
+                            "bottomMobile": 25
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": null,
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": true,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

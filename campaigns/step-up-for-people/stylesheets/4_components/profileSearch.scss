@@ -1,0 +1,80 @@
+.profile-search {
+	border-radius: inherit;
+
+	.block--has-padding &__search {
+		border-radius: inherit;
+
+		@supports (content: var(--variable)) {
+			margin-bottom: var(--pad-t, 1em);
+
+			// make flush with box
+			margin-top: calc(var(--pad-t) * -1);
+			margin-right: calc(var(--pad-r) * -1);
+			margin-left: calc(var(--pad-l) * -1);
+		}
+
+		.form-field {
+			border-radius: inherit;
+			border-width: 0;
+			background: set-color-lightness($primaryColor, 95);
+			font-size: 1rem;
+
+			@supports (content: var(--variable)) {
+				border-bottom-right-radius: 0;
+				border-bottom-left-radius: 0;
+			}
+
+			label {
+				z-index: unset;
+				top: 50%;
+				left: var(--pad-l, 1em);
+				transform: translateY(-50%);
+			}
+
+			&__label-text {
+				margin-bottom: 0;
+
+				color: inherit;
+				font-size: inherit;
+				font-weight: normal;
+				font-style: italic;
+				opacity: 0.8;
+			}
+
+			&--text input {
+				padding: calc(var(--pad-t, 1em) * 0.85) var(--pad-l, 1em);
+				border-radius: inherit;
+				background: inherit;
+
+				&[value=''] {
+					background: transparent;
+				}
+			}
+		}
+
+		.profile-search__icon {
+			top: calc(50% + 0.05em);
+			bottom: unset;
+			right: calc(var(--pad-l, 1em) * 0.75);
+			transform: translateY(-50%);
+		}
+	}
+}
+// colour variations
+@include has-shade(primary-super-light, 'background') {
+	$el: if(
+		str-index('#{&}', 'block'),
+		'&.block--has-padding',
+		'.block--has-padding'
+	);
+
+	#{$el} .profile-search__search .form-field {
+		$bg: darken($primarySuperLight, 5);
+		background: $bg;
+
+		&,
+		+ .profile-search__icon {
+			color: accessible-color($bg, $bg, AAA);
+		}
+	}
+}

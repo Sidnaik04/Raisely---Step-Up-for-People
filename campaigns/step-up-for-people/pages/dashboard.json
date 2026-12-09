@@ -1,0 +1,1088 @@
+{
+    "uuid": "e8413881-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/dashboard",
+    "title": "Dashboard • {{campaign.name}}",
+    "internalTitle": "Dashboard",
+    "name": "dashboard",
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "2b65a951-0304-4f3c-a034-bef6ca2611f7",
+            "data": {
+                "spacing": {
+                    "gutter": 40,
+                    "vertical": 0,
+                    "gutterTablet": 40
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                },
+                "customClass": "row--width-medium"
+            },
+            "cells": [
+                {
+                    "uuid": "2221e99f-71bb-439c-8822-4bd7e060d71b",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyProfileImage",
+                                        "editable": {
+                                            "profile": {
+                                                "value": "user"
+                                            },
+                                            "bottomMargin": {
+                                                "value": 20
+                                            },
+                                            "customClass": {
+                                                "value": "align-center--mb"
+                                            },
+                                            "maxWidth": {
+                                                "value": 130
+                                            },
+                                            "showRank": {
+                                                "value": false
+                                            },
+                                            "align": {
+                                                "value": "center"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 3
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "customClass": {
+                                                "value": "align-center--mb"
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Welcome ",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "inline",
+                                            "type": "dynamic-field",
+                                            "data": {
+                                                "value": "{{user.firstName}}",
+                                                "fieldPath": "user.firstName",
+                                                "title": "User First name",
+                                                "example": "Leila"
+                                            },
+                                            "nodes": [
+                                                {
+                                                    "object": "text",
+                                                    "leaves": [
+                                                        {
+                                                            "object": "leaf",
+                                                            "text": "",
+                                                            "marks": []
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 5
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "customClass": {
+                                                "value": "align-center--mb"
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 15
+                                            },
+                                            "bottomMargin": {
+                                                "value": 20
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "This is your fundraising dashboard. Come here to manage your pages, thank your donors, and see how your fundraising pages are tracking!",
+                                                    "marks": [
+                                                        {
+                                                            "object": "mark",
+                                                            "type": "bold",
+                                                            "data": {}
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyFacebookFundraisingConnect",
+                                        "editable": {
+                                            "align": {
+                                                "value": "center"
+                                            },
+                                            "modalTitle": {
+                                                "value": "Thanks for signing up, now boost your fundraising with Facebook!"
+                                            },
+                                            "modalIntro": {
+                                                "value": "Create a linked Facebook Fundraiser to easily share your campaign with friends and family and let them donate directly in Facebook."
+                                            },
+                                            "thankYouTitle": {
+                                                "value": "Congratulations, your Facebook fundraiser is live!"
+                                            },
+                                            "thankYouText": {
+                                                "value": "We've set up a fundraiser on your Facebook page. Your friends and family can now donate directly through Facebook. It's a great way to get the word out! Ready to have a look and share it?"
+                                            },
+                                            "bottomMargin": {
+                                                "value": 40
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": 40,
+                            "topMobile": 30
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "4473a297-6508-4896-a6a7-f4a4615baf04",
+            "data": {
+                "spacing": {
+                    "gutter": 25,
+                    "vertical": 20,
+                    "gutterMobile": 10,
+                    "verticalMobile": 25,
+                    "gutterTablet": 20
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                },
+                "customClass": ""
+            },
+            "cells": [
+                {
+                    "uuid": "9df3be27-0355-45d1-99ec-85008970651d",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 7,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyProfileNotification",
+                                        "editable": {
+                                            "bgColor": {
+                                                "value": "secondary-darkest"
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "padding": {
+                                                "value": {
+                                                    "top": 15,
+                                                    "bottom": 15,
+                                                    "left": 15,
+                                                    "right": 15
+                                                }
+                                            },
+                                            "bottomMargin": {
+                                                "value": 25
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 15
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": [
+                                                        {
+                                                            "object": "mark",
+                                                            "type": "bold",
+                                                            "data": {}
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyProfileHelper",
+                                        "editable": {
+                                            "text": {
+                                                "value": "Default text"
+                                            },
+                                            "bottomMargin": {
+                                                "value": 35
+                                            },
+                                            "includeBlogPost": {
+                                                "value": true
+                                            },
+                                            "includeSharedPage": {
+                                                "value": true
+                                            },
+                                            "includeSelfDonated": {
+                                                "value": true
+                                            },
+                                            "includeUpdatedPhoto": {
+                                                "value": true
+                                            },
+                                            "includeUpdatedDescription": {
+                                                "value": true
+                                            },
+                                            "includeLogFirstActivity": {
+                                                "value": true
+                                            },
+                                            "showActions": {
+                                                "value": true
+                                            },
+                                            "bgColor": {
+                                                "value": null
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            },
+                                            "visibility": {
+                                                "value": "has-profile"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyControlPanel",
+                                        "editable": {
+                                            "text": {
+                                                "value": "Default text"
+                                            },
+                                            "hideOnMobile": {
+                                                "value": false
+                                            },
+                                            "hideOnDesktop": {
+                                                "value": true
+                                            },
+                                            "bottomMargin": {
+                                                "value": 20
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyStravaActivityList",
+                                        "editable": {
+                                            "heading": {
+                                                "value": {
+                                                    "text": "My Activity",
+                                                    "level": 5,
+                                                    "color": "primary-darkest",
+                                                    "align": "center"
+                                                }
+                                            },
+                                            "profile": {
+                                                "value": "user"
+                                            },
+                                            "showActivityType": {
+                                                "value": true
+                                            },
+                                            "padding": {
+                                                "value": {
+                                                    "top": 20,
+                                                    "bottom": 20,
+                                                    "left": 20,
+                                                    "right": 20
+                                                }
+                                            },
+                                            "bgColor": {
+                                                "value": "primary-superLight"
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            },
+                                            "topMarginMobile": {
+                                                "value": null
+                                            },
+                                            "showIcons": {
+                                                "value": true
+                                            },
+                                            "bottomMargin": {
+                                                "value": 35
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            },
+                                            "enableActivityLogging": {
+                                                "value": true
+                                            },
+                                            "enableActivityIntegrations": {
+                                                "value": true
+                                            },
+                                            "hideOnDesktop": {
+                                                "value": true
+                                            },
+                                            "hideOnTablet": {
+                                                "value": true
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyActivityTracker",
+                                        "editable": {
+                                            "heading": {
+                                                "value": {
+                                                    "text": "My Activity Stats",
+                                                    "level": 6,
+                                                    "color": "secondary-darkest",
+                                                    "align": "left"
+                                                }
+                                            },
+                                            "profile": {
+                                                "value": "user"
+                                            },
+                                            "color": {
+                                                "value": ""
+                                            },
+                                            "showIcons": {
+                                                "value": true
+                                            },
+                                            "displayStreak": {
+                                                "value": true
+                                            },
+                                            "displayBestDay": {
+                                                "value": true
+                                            },
+                                            "displayAverage": {
+                                                "value": true
+                                            },
+                                            "numberOfDays": {
+                                                "value": 30
+                                            },
+                                            "bgColor": {
+                                                "value": "secondary-superLight"
+                                            },
+                                            "padding": {
+                                                "value": {
+                                                    "top": 20,
+                                                    "bottom": 20,
+                                                    "left": 20,
+                                                    "right": 20
+                                                }
+                                            },
+                                            "bottomMargin": {
+                                                "value": 20
+                                            },
+                                            "visibility": {
+                                                "value": "has-profile"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyBadges",
+                                        "editable": {
+                                            "text": {
+                                                "value": "Default text"
+                                            },
+                                            "bottomMargin": {
+                                                "value": 35
+                                            },
+                                            "padding": {
+                                                "value": {
+                                                    "top": 20,
+                                                    "bottom": 20,
+                                                    "left": 20,
+                                                    "right": 20,
+                                                    "topMobile": 15,
+                                                    "bottomMobile": 15,
+                                                    "leftMobile": 15,
+                                                    "rightMobile": 15,
+                                                    "topTablet": 20,
+                                                    "bottomTablet": 20,
+                                                    "leftTablet": 20,
+                                                    "rightTablet": 20
+                                                }
+                                            },
+                                            "bgColor": {
+                                                "value": "secondary-superLight"
+                                            },
+                                            "borderWidth": {
+                                                "value": {
+                                                    "top": 0,
+                                                    "bottom": 0,
+                                                    "left": 0,
+                                                    "right": 0
+                                                }
+                                            },
+                                            "borderColor": {
+                                                "value": null
+                                            },
+                                            "borderStyle": {
+                                                "value": "solid"
+                                            },
+                                            "profile": {
+                                                "value": "user"
+                                            },
+                                            "heading": {
+                                                "value": {
+                                                    "color": "secondary-darkest"
+                                                }
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            },
+                                            "visibility": {
+                                                "value": "has-profile"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "My Resources",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyResourceList",
+                                        "editable": {
+                                            "resources": {
+                                                "value": [
+                                                    {
+                                                        "title": "Example Resource",
+                                                        "description": "This is an example resource that will help your fundraisers",
+                                                        "file": "https://raisely-images.imgix.net/charity-challenge/uploads/example-resource-pdf-946ef2.pdf"
+                                                    },
+                                                    {
+                                                        "title": "Example Resource",
+                                                        "description": "This is an example resource that will help your fundraisers",
+                                                        "file": "https://raisely-images.imgix.net/charity-challenge/uploads/example-resource-pdf-946ef2.pdf"
+                                                    },
+                                                    {
+                                                        "title": "Example Resource",
+                                                        "description": "This is an example resource that will help your fundraisers",
+                                                        "file": "https://s3-ap-southeast-2.amazonaws.com/raisely-images/charity-challenge/uploads/example-resource-pdf-168a8d.pdf"
+                                                    }
+                                                ]
+                                            },
+                                            "layout": {
+                                                "value": "slider"
+                                            },
+                                            "bottomMargin": {
+                                                "value": 35
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            }
+                                        },
+                                        "layout": {
+                                            "value": "grid"
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "My QR Code",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyQRCode",
+                                        "editable": {
+                                            "profile": {
+                                                "value": "user"
+                                            },
+                                            "title": {
+                                                "value": "Download your QR Code"
+                                            },
+                                            "description": {
+                                                "value": "Download a handy QR code to print out and make it easy for people to find your fundraising page."
+                                            },
+                                            "button": {
+                                                "value": "Download"
+                                            },
+                                            "bottomMargin": {
+                                                "value": 35
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "visibility": {
+                                                "value": "has-profile"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "My Donors",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyDashboardDonationStream",
+                                        "editable": {
+                                            "heading": {
+                                                "value": {
+                                                    "text": "",
+                                                    "level": 3,
+                                                    "color": null
+                                                }
+                                            },
+                                            "limit": {
+                                                "value": 5
+                                            },
+                                            "sort": {
+                                                "value": "date"
+                                            },
+                                            "order": {
+                                                "value": "desc"
+                                            },
+                                            "disableThankYou": {
+                                                "value": false
+                                            },
+                                            "bottomMargin": {
+                                                "value": 35
+                                            },
+                                            "borderWidth": {
+                                                "value": {
+                                                    "top": 2,
+                                                    "bottom": 2,
+                                                    "left": 2,
+                                                    "right": 2
+                                                }
+                                            },
+                                            "borderColor": {
+                                                "value": "primary-dark"
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            },
+                                            "visibility": {
+                                                "value": "has-profile"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "visibility": {
+                                                "value": "has-profile"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "My updates",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyPostFeed",
+                                        "editable": {
+                                            "heading": {
+                                                "value": {
+                                                    "text": "",
+                                                    "level": 3,
+                                                    "color": null
+                                                }
+                                            },
+                                            "profile": {
+                                                "value": "user"
+                                            },
+                                            "direction": {
+                                                "value": "vertical"
+                                            },
+                                            "limit": {
+                                                "value": 5
+                                            },
+                                            "postCreate": {
+                                                "value": "modal"
+                                            },
+                                            "visibility": {
+                                                "value": "has-profile"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": null,
+                            "topMobile": -15,
+                            "bottom": 50,
+                            "bottomMobile": 0
+                        }
+                    }
+                },
+                {
+                    "uuid": "611af57b-629a-4ca4-8178-5971ced5a899",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 5,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyControlPanel",
+                                        "editable": {
+                                            "text": {
+                                                "value": "Default text"
+                                            },
+                                            "hideOnMobile": {
+                                                "value": false
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyStravaActivityList",
+                                        "editable": {
+                                            "heading": {
+                                                "value": {
+                                                    "text": "My Activity Log",
+                                                    "level": 5,
+                                                    "color": "primary-darkest",
+                                                    "align": "center"
+                                                }
+                                            },
+                                            "profile": {
+                                                "value": "user"
+                                            },
+                                            "showActivityType": {
+                                                "value": true
+                                            },
+                                            "padding": {
+                                                "value": {
+                                                    "top": 25,
+                                                    "bottom": 25,
+                                                    "left": 25,
+                                                    "right": 25
+                                                }
+                                            },
+                                            "bgColor": {
+                                                "value": "primary-superLight"
+                                            },
+                                            "topMargin": {
+                                                "value": 40
+                                            },
+                                            "topMarginMobile": {
+                                                "value": null
+                                            },
+                                            "showIcons": {
+                                                "value": true
+                                            },
+                                            "bottomMargin": {
+                                                "value": 35
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            },
+                                            "enableActivityLogging": {
+                                                "value": true
+                                            },
+                                            "enableActivityIntegrations": {
+                                                "value": true
+                                            },
+                                            "hideOnMobile": {
+                                                "value": true
+                                            },
+                                            "hideOnTablet": {
+                                                "value": true
+                                            },
+                                            "visibility": {
+                                                "value": "has-profile"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": null,
+                            "sticky": true,
+                            "bottom": 50,
+                            "bottomMobile": 0
+                        },
+                        "hideOnMobile": true
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": "hasProfile",
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": false,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

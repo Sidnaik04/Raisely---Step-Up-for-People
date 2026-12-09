@@ -1,0 +1,270 @@
+$cardPadding: 1rem;
+
+.post {
+	&__wrapper {
+		display: flex;
+		flex-wrap: wrap;
+
+		height: 100%;
+		display: flex;
+		align-items: flex-start;
+		flex-direction: column;
+		justify-content: flex-end;
+
+		// move post meta above title
+		.post__meta {
+			order: 0;
+		}
+
+		.post__title,
+		.post__content {
+			order: 1;
+			width: 100%;
+		}
+	}
+
+	&--detail-full {
+		.post__meta__date {
+			&:before {
+				margin: 0.5rem;
+				// Numeric entity for a middot
+				content: '\00B7';
+			}
+		}
+	}
+
+	// Post item used in blog feed
+	&--detail-item {
+		position: relative;
+		overflow: hidden;
+
+		pointer-events: none;
+		border-width: 0;
+
+		@include border-radius;
+
+		@include glassify($shadow: true);
+
+		&:hover,
+		&:focus-within {
+			.post__image img {
+				transform: scale3d(1.05, 1.05, 1);
+			}
+		}
+
+		// target 'Read more' and image link
+		a[href*='/posts/'] {
+			@include fill;
+			pointer-events: all;
+		}
+
+		.post {
+			backface-visibility: hidden;
+
+			&__meta {
+				position: relative;
+
+				@include respond-to('mobile', true) {
+					font-size: 11px;
+				}
+
+				&__author-name,
+				&__date {
+					color: inherit;
+					opacity: 1;
+				}
+
+				.post__meta__author + .post__meta__date::before {
+					background: currentColor;
+					opacity: 0.5;
+				}
+			}
+
+			&__title {
+				@include h4;
+
+				// reset title link
+				a[href*='/posts/'] {
+					@include fill(unset, relative);
+
+					&:hover,
+					&:focus,
+					&:active {
+						color: inherit;
+						font-weight: inherit;
+						font-style: inherit;
+					}
+				}
+			}
+
+			&__content {
+				margin-bottom: 0;
+				position: relative;
+
+				// Read more
+				+ .button {
+					opacity: 0;
+					font-size: 0;
+					backdrop-filter: none;
+					border: 0;
+				}
+			}
+
+			&__image {
+				@include fill;
+				@include border-radius;
+				width: 100%;
+
+				img {
+					transition: transform 1s $easeOut;
+				}
+
+				&:after {
+					content: '';
+					@include fill;
+					background: linear-gradient(
+							8deg,
+							rgba(darken($primaryDarkest, 5), 0.75) 20%,
+							rgba(darken($primaryDarkest, 5), 0) 70%
+						)
+						no-repeat bottom / 100%;
+					mix-blend-mode: multiply;
+				}
+			}
+		}
+
+		// has image
+		&.post--image {
+			border: 0;
+			padding-left: 0;
+
+			.post {
+				&__wrapper {
+					&,
+					.post__title {
+						color: white;
+					}
+
+					&:before {
+						content: '';
+						width: 100%;
+						display: block;
+						padding-bottom: 33.333%;
+					}
+				}
+			}
+		}
+	}
+
+	&--direction-horizontal {
+		.post__content {
+			@include font-size('smallest');
+		}
+
+		@supports (-webkit-line-clamp: 3) or (line-clamp: 3) {
+			$lineHeight: 1.4;
+			$spacing: 1rem;
+
+			.post {
+				&__title {
+					margin-bottom: 0;
+				}
+
+				&__title,
+				&__meta {
+					transition: 0.3s $easeOut;
+					transform: translate3d(
+						0,
+						calc(
+							#{font-size('smallest')} * 3 * #{$lineHeight} + #{$spacing}
+						),
+						0
+					);
+
+					@media (hover: none) {
+						transform: none;
+					}
+				}
+
+				&__content {
+					display: -webkit-box;
+					display: box;
+					-webkit-line-clamp: 3;
+					line-clamp: 3;
+					-webkit-box-orient: vertical;
+					box-orient: vertical;
+					overflow: hidden;
+
+					margin-top: #{$spacing};
+					height: calc(3em * #{$lineHeight});
+					line-height: $lineHeight;
+					transform: translate3d(0, calc(100% + #{$spacing}), 0);
+					opacity: 0;
+
+					transition: 0.3s $easeOut;
+					transition-property: opacity, transform;
+
+					@media (hover: none) {
+						opacity: 1;
+						transform: none;
+					}
+				}
+			}
+
+			> a:hover + .post__wrapper,
+			> a:focus + .post__wrapper,
+			&:hover,
+			&:focus {
+				.post__title,
+				.post__meta {
+					transform: none;
+				}
+
+				.post__content {
+					transform: none;
+					opacity: 1;
+					transition-delay: 0.05s;
+				}
+			}
+		}
+	}
+
+	&--direction-vertical,
+	&--direction-horizontal {
+		&.post--image {
+			.post__image {
+				width: 100%;
+				height: 100%;
+
+				img {
+					height: 100%;
+				}
+			}
+
+			@include respond-to('tablet', true) {
+				padding-left: 0;
+
+				.post__image {
+					width: 100%;
+					height: 100%;
+
+					img {
+						height: 100%;
+					}
+				}
+
+				.post__wrapper {
+					padding: $cardPadding;
+				}
+			}
+		}
+
+		.post__wrapper {
+			padding: $cardPadding;
+
+			@include respond-to('tablet', true) {
+				padding: $cardPadding;
+			}
+		}
+	}
+}

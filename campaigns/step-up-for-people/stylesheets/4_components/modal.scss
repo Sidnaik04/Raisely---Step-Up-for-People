@@ -1,0 +1,52 @@
+.modal {
+	&__back {
+		background: rgba(set-color-lightness($primaryColor, 5), 0.75);
+		backdrop-filter: blur(3px);
+	}
+
+	&__content {
+		@include respond-to('mobile') {
+			padding: 0;
+			transform: translate3d(0, 10vh, 0);
+			animation-delay: 0.1s;
+			animation-duration: 0.25s;
+
+			align-self: flex-end;
+			margin-bottom: 0;
+		}
+	}
+
+	&:not(&--full) h2,
+	&:not(&--full) h3 {
+		@include h4;
+	}
+
+	.raisely-profile-form {
+		max-width: unset;
+	}
+
+	&__content-box {
+		@include border-radius;
+
+		@include respond-to('mobile') {
+			padding-top: 0.75rem;
+			border-radius: 0;
+			margin: 0;
+		}
+	}
+
+	@include respond-to('mobile') {
+		&__close {
+			position: relative;
+			color: inherit;
+			width: 100%;
+			height: auto;
+			bottom: unset;
+			margin-bottom: 0.5rem;
+
+			.icon {
+				color: inherit !important;
+			}
+		}
+	}
+}

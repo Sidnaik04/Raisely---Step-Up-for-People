@@ -1,0 +1,35 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading"
+        },
+        {
+            "id": "intro",
+            "type": "textarea",
+            "label": "Intro text"
+        },
+        {
+            "id": "p1Title",
+            "type": "text",
+            "label": "Program 1 title"
+        },
+        {
+            "id": "p1Text",
+            "type": "textarea",
+            "label": "Program 1 text"
+        },
+        {
+            "id": "p2Title",
+            "type": "text",
+            "label": "Program 2 title"
+        },
+        {
+            "id": "p2Text",
+            "type": "textarea",
+            "label": "Program 2 text"
+        }
+    ],
+    "uuid": "0936d340-bb03-11f1-a264-b19aed40c3aa"
+}

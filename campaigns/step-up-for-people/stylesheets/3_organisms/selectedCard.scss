@@ -1,0 +1,113 @@
+.raisely-select-card {
+	$lightColor: set-color-lightness($primaryColor, 95);
+	$lightestColor: set-color-lightness($primaryColor, 75);
+
+	@include border-radius;
+
+	background: $lightColor;
+	color: accessible-color($primaryColor, $lightColor, 6);
+
+	padding: 0.5em;
+	position: relative;
+	margin-bottom: calc(1rem + 20px);
+
+	hr {
+		display: none;
+	}
+
+	li {
+		list-style: none;
+		border-color: inherit;
+	}
+
+	label:first-child {
+		font-weight: bold;
+		text-transform: uppercase;
+		letter-spacing: 0.15em;
+		font-size: 12px;
+		margin-bottom: 0.33em;
+		display: inline-block;
+	}
+
+	&__menu {
+		@include border-radius;
+		border: none;
+		padding: 0;
+		margin: 0;
+
+		// position 'Or enter new one' label
+		~ label {
+			position: absolute;
+			top: 100%;
+			margin-top: 8px;
+			font-size: 15px;
+			left: 0;
+			right: 0;
+			text-align: center;
+		}
+
+		&--has-cards {
+			padding: 0.25em;
+			border: 1px solid $lightColor;
+
+			position: relative;
+			z-index: 1;
+
+			&:hover,
+			&:focus-within {
+				border-color: accessible-color($primaryColor);
+				border-bottom-right-radius: 0;
+				border-bottom-left-radius: 0;
+			}
+		}
+
+		&-item {
+			@include border-radius;
+			transition: 0.3s $easeOut;
+
+			&,
+			&--selected {
+				background: white;
+				color: accessible-color($primaryColor);
+			}
+
+			&,
+			&:last-of-type {
+				border: 2px solid $lightestColor;
+			}
+
+			&:hover,
+			&:focus {
+				background: $lightestColor;
+				color: accessible-color(
+					$primaryColor,
+					set-color-lightness($primaryColor, 75)
+				);
+			}
+		}
+	}
+
+	&__hover-menu {
+		padding: 0.25em;
+		border: 1px solid;
+		border-color: inherit;
+		border-top: 0;
+
+		&:empty {
+			padding: 0;
+			border: none;
+		}
+
+		@include border-radius;
+		border-top-right-radius: 0;
+		border-top-left-radius: 0;
+
+		li {
+			margin-bottom: 0.25em;
+
+			&:last-child {
+				margin-bottom: 0;
+			}
+		}
+	}
+}

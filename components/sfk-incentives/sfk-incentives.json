@@ -1,0 +1,50 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading"
+        },
+        {
+            "id": "i1Title",
+            "type": "text",
+            "label": "Incentive 1 title"
+        },
+        {
+            "id": "i1Text",
+            "type": "textarea",
+            "label": "Incentive 1 text"
+        },
+        {
+            "id": "i2Title",
+            "type": "text",
+            "label": "Incentive 2 title"
+        },
+        {
+            "id": "i2Text",
+            "type": "textarea",
+            "label": "Incentive 2 text"
+        },
+        {
+            "id": "i3Title",
+            "type": "text",
+            "label": "Incentive 3 title"
+        },
+        {
+            "id": "i3Text",
+            "type": "textarea",
+            "label": "Incentive 3 text"
+        },
+        {
+            "id": "i4Title",
+            "type": "text",
+            "label": "Incentive 4 title"
+        },
+        {
+            "id": "i4Text",
+            "type": "textarea",
+            "label": "Incentive 4 text"
+        }
+    ],
+    "uuid": "03badd30-bb03-11f1-9adf-a7d0d4931f6c"
+}

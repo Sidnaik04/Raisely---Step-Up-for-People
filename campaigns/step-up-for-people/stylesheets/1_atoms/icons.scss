@@ -1,0 +1,57 @@
+.icon-container .icon {
+	z-index: 1;
+
+	@if global-variable-exists(hasCircularIcons) and $hasCircularIcons {
+		&--normal:not(override) {
+			width: 2em;
+			height: 2em;
+		}
+
+		&--medium:not(override) {
+			width: 1.666em;
+			height: 1.666em;
+		}
+
+		position: relative;
+		border-radius: 50%;
+
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+
+		@include glassify(currentColor, $shadow: true);
+
+		.block--text-color-is-dark & {
+			@include glassify($shadow: true);
+		}
+
+		@include supports-glass {
+			@include row-has-background {
+				@include apply-glassy-blur;
+			}
+
+			[class*='col--background'] & {
+				@include apply-glassy-blur;
+			}
+		}
+
+		&:before,
+		&:after {
+			border-radius: inherit;
+		}
+
+		i {
+			width: 1em;
+			height: 1em;
+			z-index: 1;
+		}
+	}
+
+	&--normal {
+		font-size: 2.25rem;
+	}
+
+	&--mediun {
+		font-size: 3rem;
+	}
+}

@@ -1,0 +1,283 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading",
+            "default": "Choose your Christmas gift"
+        },
+        {
+            "id": "intro",
+            "type": "textarea",
+            "label": "Intro text",
+            "default": "Pick a gift amount, then multiply it to give even more joy this Christmas."
+        },
+        {
+            "id": "monthlyHint",
+            "type": "text",
+            "label": "Monthly nudge text",
+            "default": "Support kids year-round"
+        },
+        {
+            "id": "popularLabel",
+            "type": "text",
+            "label": "Most popular badge",
+            "default": "Most Popular"
+        },
+        {
+            "id": "syncToForm",
+            "type": "select",
+            "label": "Sync total into homepage donation form?",
+            "default": "yes",
+            "options": [
+                {
+                    "label": "Yes — update the donation form amount",
+                    "value": "yes"
+                },
+                {
+                    "label": "No — picker only",
+                    "value": "no"
+                }
+            ]
+        },
+        {
+            "id": "hideDefaultAmounts",
+            "type": "select",
+            "label": "Hide default amount buttons on the form?",
+            "default": "yes",
+            "options": [
+                {
+                    "label": "Yes",
+                    "value": "yes"
+                },
+                {
+                    "label": "No",
+                    "value": "no"
+                }
+            ]
+        },
+        {
+            "id": "g1Amount",
+            "type": "text",
+            "label": "Gift 1 amount (dollars)",
+            "default": "30"
+        },
+        {
+            "id": "g1Title",
+            "type": "text",
+            "label": "Gift 1 title",
+            "default": "Cosy Christmas"
+        },
+        {
+            "id": "g1Text",
+            "type": "textarea",
+            "label": "Gift 1 impact text (use {qty} for quantity)",
+            "default": "Your gift can provide warm clothes for {qty} child this Christmas."
+        },
+        {
+            "id": "g1Icon",
+            "type": "select",
+            "label": "Gift 1 icon",
+            "default": "coat",
+            "options": [
+                {
+                    "label": "Gift",
+                    "value": "gift"
+                },
+                {
+                    "label": "Coat",
+                    "value": "coat"
+                },
+                {
+                    "label": "Heart",
+                    "value": "heart"
+                },
+                {
+                    "label": "Star",
+                    "value": "star"
+                },
+                {
+                    "label": "Family",
+                    "value": "family"
+                },
+                {
+                    "label": "Health",
+                    "value": "health"
+                }
+            ]
+        },
+        {
+            "id": "g2Amount",
+            "type": "text",
+            "label": "Gift 2 amount (dollars)",
+            "default": "50"
+        },
+        {
+            "id": "g2Title",
+            "type": "text",
+            "label": "Gift 2 title",
+            "default": "Everyday Essentials"
+        },
+        {
+            "id": "g2Text",
+            "type": "textarea",
+            "label": "Gift 2 impact text (use {qty})",
+            "default": "Your gift can provide clothing, shoes and school supplies for {qty} child."
+        },
+        {
+            "id": "g2Icon",
+            "type": "select",
+            "label": "Gift 2 icon",
+            "default": "gift",
+            "options": [
+                {
+                    "label": "Gift",
+                    "value": "gift"
+                },
+                {
+                    "label": "Coat",
+                    "value": "coat"
+                },
+                {
+                    "label": "Heart",
+                    "value": "heart"
+                },
+                {
+                    "label": "Star",
+                    "value": "star"
+                },
+                {
+                    "label": "Family",
+                    "value": "family"
+                },
+                {
+                    "label": "Health",
+                    "value": "health"
+                }
+            ]
+        },
+        {
+            "id": "g3Amount",
+            "type": "text",
+            "label": "Gift 3 amount (dollars)",
+            "default": "100"
+        },
+        {
+            "id": "g3Title",
+            "type": "text",
+            "label": "Gift 3 title",
+            "default": "Family Christmas"
+        },
+        {
+            "id": "g3Text",
+            "type": "textarea",
+            "label": "Gift 3 impact text (use {qty})",
+            "default": "Your gift can sponsor a full Christmas pack for {qty} family."
+        },
+        {
+            "id": "g3Icon",
+            "type": "select",
+            "label": "Gift 3 icon",
+            "default": "family",
+            "options": [
+                {
+                    "label": "Gift",
+                    "value": "gift"
+                },
+                {
+                    "label": "Coat",
+                    "value": "coat"
+                },
+                {
+                    "label": "Heart",
+                    "value": "heart"
+                },
+                {
+                    "label": "Star",
+                    "value": "star"
+                },
+                {
+                    "label": "Family",
+                    "value": "family"
+                },
+                {
+                    "label": "Health",
+                    "value": "health"
+                }
+            ]
+        },
+        {
+            "id": "g3Popular",
+            "type": "select",
+            "label": "Mark gift 3 as Most Popular?",
+            "default": "yes",
+            "options": [
+                {
+                    "label": "Yes",
+                    "value": "yes"
+                },
+                {
+                    "label": "No",
+                    "value": "no"
+                }
+            ]
+        },
+        {
+            "id": "g4Amount",
+            "type": "text",
+            "label": "Gift 4 amount (dollars)",
+            "default": "200"
+        },
+        {
+            "id": "g4Title",
+            "type": "text",
+            "label": "Gift 4 title",
+            "default": "Healthy Futures"
+        },
+        {
+            "id": "g4Text",
+            "type": "textarea",
+            "label": "Gift 4 impact text (use {qty})",
+            "default": "Your gift can cover vital medication and care for {qty} child."
+        },
+        {
+            "id": "g4Icon",
+            "type": "select",
+            "label": "Gift 4 icon",
+            "default": "health",
+            "options": [
+                {
+                    "label": "Gift",
+                    "value": "gift"
+                },
+                {
+                    "label": "Coat",
+                    "value": "coat"
+                },
+                {
+                    "label": "Heart",
+                    "value": "heart"
+                },
+                {
+                    "label": "Star",
+                    "value": "star"
+                },
+                {
+                    "label": "Family",
+                    "value": "family"
+                },
+                {
+                    "label": "Health",
+                    "value": "health"
+                }
+            ]
+        },
+        {
+            "id": "ctaLabel",
+            "type": "text",
+            "label": "Continue button label",
+            "default": "Continue to donate"
+        }
+    ],
+    "uuid": "95418900-c7ee-11f1-a8dc-b3103ea3a5f7"
+}

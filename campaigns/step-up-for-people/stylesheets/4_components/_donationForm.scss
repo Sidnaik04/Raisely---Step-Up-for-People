@@ -1,0 +1,191 @@
+.donation-form {
+	--bg-color: white;
+	background: white;
+
+	@include glassify();
+	@include supports-glass {
+		@include apply-glassy-blur(12px, true);
+
+		&:before {
+			opacity: 0.975;
+		}
+	}
+
+	@include border-radius;
+
+	@if global-variable-exists(hasBoxShadow) and $hasBoxShadow {
+		border-width: 0;
+		@include box-shadow;
+	} @else {
+		border-width: get-theme-border-width();
+		border-color: currentColor;
+	}
+
+	.signup-form & {
+		border-width: 0;
+		box-shadow: none;
+	}
+
+	&__payment-buttons,
+	&__amount-type {
+		border: 2px solid;
+		display: inline;
+		display: inline-flex;
+
+		@include respond-to('mobile') {
+			margin-bottom: 0.75rem;
+		}
+
+		@if global-variable-exists(hasRoundedCorners) and $hasRoundedCorners {
+			border-radius: 1em;
+		} @else {
+			border-radius: 3px;
+		}
+
+		.button,
+		&-btn {
+			margin: -2px;
+			border: none;
+			height: 100%;
+
+			line-height: 1;
+			letter-spacing: 0.075em;
+			text-transform: uppercase;
+
+			@if global-variable-exists(hasRoundedCorners) and $hasRoundedCorners
+			{
+				padding: 6px 10px;
+
+				&,
+				&:first-child,
+				&:last-child {
+					border-radius: 1em;
+				}
+			} @else {
+				padding: 6px 8px;
+				border-radius: 3px;
+			}
+		}
+	}
+
+	&__amount-btn,
+	&__other-field.form-field {
+		margin: 5px;
+		font-family: $numberFontFamily;
+		font-size: 1.75rem;
+
+		border-width: get-theme-border-width();
+
+		@if global-variable-exists(hasRoundedCorners) and $hasRoundedCorners {
+			border-radius: 3rem;
+		}
+	}
+
+	&__amount-btn,
+	&__other-field.form-field input {
+		--pad-y: 0.4em;
+		--pad-x: 0.75em;
+	}
+
+	&__amount-btn--image {
+		padding-top: 0;
+	}
+
+	&__other-field.form-field {
+		color: inherit;
+
+		.form-field__input-group__prepend,
+		.input-full {
+			padding-top: calc(0.4em - #{get-theme-border-width()});
+			padding-bottom: calc(0.4em - #{get-theme-border-width()});
+			font-weight: inherit;
+		}
+
+		.form-field__input-group__prepend {
+			opacity: 1;
+		}
+
+		.input-full::placeholder {
+			color: inherit;
+			opacity: 0.5;
+		}
+	}
+
+	@include respond-to('mobile') {
+		&__amount-btn,
+		&__other-field.form-field {
+			max-width: 13ch;
+			&--image {
+				max-width: 100%;
+			}
+		}
+	}
+
+	// Processing
+	&__submitting {
+		@include respond-to('min-tablet') {
+			@include h4;
+		}
+
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		align-content: center;
+
+		> div {
+			height: auto;
+		}
+
+		&-label {
+			animation: submittingPulse ease-in-out 1.5s infinite;
+			margin-top: 0.5em;
+			margin-left: 0;
+			width: 100%;
+
+			@keyframes submittingPulse {
+				0% {
+					opacity: 0;
+				}
+				40% {
+					opacity: 1;
+				}
+				60% {
+					opacity: 1;
+				}
+				100% {
+					opacity: 0;
+				}
+			}
+		}
+	}
+
+	// Thank you
+	&__body--success {
+		p {
+			@include responsive-font-size($paragraphFontSize, 1);
+		}
+
+		.share {
+			justify-content: center;
+		}
+
+		@include respond-to('mobile') {
+			.share-button {
+				font-size: 1em;
+				margin-right: 0;
+				flex-basis: 100%;
+				width: 100%;
+			}
+		}
+	}
+
+	// modifier variants
+	&--hide-stages &__header &__stages {
+		display: none;
+	}
+
+	&--flush-top & {
+		border-top-right-radius: 0;
+		border-top-left-radius: 0;
+	}
+}

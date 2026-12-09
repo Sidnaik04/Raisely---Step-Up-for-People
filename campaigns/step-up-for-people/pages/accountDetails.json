@@ -1,0 +1,254 @@
+{
+    "uuid": "e8411171-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/account/details",
+    "title": "My Account • {{campaign.name}}",
+    "internalTitle": "My Account | Details",
+    "name": "accountDetails",
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "5aa48d3b-8e3c-4672-9857-4f07b2bb255f",
+            "data": {
+                "spacing": {
+                    "gutter": 20,
+                    "vertical": 30,
+                    "gutterTablet": 15,
+                    "gutterMobile": 12.5,
+                    "verticalMobile": 0
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0,
+                    "responsive": {
+                        "desktop": {
+                            "url": null
+                        }
+                    }
+                },
+                "customClass": "",
+                "hideOnDesktop": true,
+                "hideOnTablet": true
+            },
+            "cells": [
+                {
+                    "uuid": "32628b7b-0e1d-4369-85df-ce22fe118761",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 140
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 40
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Your Account",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "95e7b3a6-9cbc-4a67-aaf6-f93ce0c93eff",
+            "data": {
+                "spacing": {
+                    "gutter": 20,
+                    "vertical": 30,
+                    "gutterTablet": 15,
+                    "gutterMobile": 12.5,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    }
+                },
+                "customClass": "row--inset",
+                "hideOnMobile": true
+            },
+            "cells": [
+                {
+                    "uuid": "a6d6e541-862d-4d13-9535-3dfb6b5bd098",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "secondary-superLight"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 140
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 80
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Your Account",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "0bb4d7d6-1dc3-4dd0-8cc0-1081944c3dd9",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 40,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": "#ffffff",
+                    "textColor": "#000000",
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "7bf438d3-0acf-4b18-b67b-2586e5a45d33",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyAccountForm",
+                                        "editable": {}
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": "loggedIn",
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": true,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

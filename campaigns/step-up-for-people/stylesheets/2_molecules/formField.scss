@@ -1,0 +1,11 @@
+.form-field {
+	&,
+	&--checkbox input {
+		border-width: get-theme-border-width();
+		@include border-radius('small');
+	}
+
+	&--checkbox input {
+		font-size: 1.2rem;
+	}
+}

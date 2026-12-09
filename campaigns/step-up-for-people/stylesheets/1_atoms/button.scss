@@ -1,0 +1,45 @@
+.button {
+	border-width: get-theme-border-width();
+	letter-spacing: 0.1em;
+
+	// custom inverse hover
+	&--inverse:hover,
+	&--inverse:focus {
+		color: accessible-color($primaryDarker, $btnInverseBgColor);
+	}
+
+	// custom dark button
+	&--primary-dark {
+		&,
+		&:visited {
+			background: $primaryDarker;
+			border-color: $primaryDarker;
+			color: accessible-color($primaryDarker, $primaryDarker, 7.5);
+		}
+
+		&:before {
+			background: transparent;
+		}
+
+		&:before,
+		&:after {
+			border-color: transparent;
+		}
+
+		&:hover,
+		&:focus {
+			background: lighten($primaryDarker, 10);
+			border-color: lighten($primaryDarker, 10);
+			color: accessible-color(
+				$primaryDarker,
+				lighten($primaryDarker, 10),
+				7.5
+			);
+		}
+	}
+
+	// sizes
+	&s--small & {
+		padding: 0.333em 0.666em;
+	}
+}

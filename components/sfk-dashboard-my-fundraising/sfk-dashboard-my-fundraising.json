@@ -1,0 +1,47 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading",
+            "default": "My Fundraising"
+        },
+        {
+            "id": "raisedLabel",
+            "type": "text",
+            "label": "Raised label",
+            "default": "Raised"
+        },
+        {
+            "id": "goalLabel",
+            "type": "text",
+            "label": "Goal label",
+            "default": "My Goal"
+        },
+        {
+            "id": "teamGoalLabel",
+            "type": "text",
+            "label": "Team goal label",
+            "default": "Team Goal"
+        },
+        {
+            "id": "shareLabel",
+            "type": "text",
+            "label": "Share button label",
+            "default": "Share my page"
+        },
+        {
+            "id": "individualTabLabel",
+            "type": "text",
+            "label": "Individual tab label",
+            "default": "Myself"
+        },
+        {
+            "id": "teamTabLabel",
+            "type": "text",
+            "label": "Team tab label",
+            "default": "My Team"
+        }
+    ],
+    "uuid": "b6a633d0-c0c2-11f1-a7f5-cf4c2ffae9ed"
+}

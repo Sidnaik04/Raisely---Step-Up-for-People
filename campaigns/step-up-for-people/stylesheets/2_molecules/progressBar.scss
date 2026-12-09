@@ -1,0 +1,58 @@
+.progress-bar {
+	&__progress {
+		@if global-variable-exists(progressBarRounded) and $progressBarRounded {
+			border-radius: 0.5em;
+		} @else if
+			global-variable-exists(hasRoundedCorners) and
+			$hasRoundedCorners
+		{
+			border-radius: 0.2em;
+		} @else {
+			border-radius: 0;
+		}
+
+		.progress-bar__bar {
+			border-radius: inherit;
+		}
+	}
+
+	&__bar {
+		background: accessible-color($progressBarColor);
+	}
+
+	&--size-small {
+		font-size: 12px;
+	}
+
+	&--size-medium {
+		@include responsive-font-size(22px);
+	}
+
+	&--size-large {
+	}
+
+	&__stats-outter {
+		min-height: 1em;
+	}
+
+	.col__container .raisely-blockwrapper > & {
+		color: inherit;
+
+		.progress-bar__progress {
+			background: transparent;
+			color: inherit;
+
+			&:before {
+				content: '';
+				@include fill;
+				opacity: 0.25;
+				border-radius: inherit;
+				background: currentColor;
+			}
+		}
+
+		.progress-bar__bar {
+			// background: currentColor;
+		}
+	}
+}

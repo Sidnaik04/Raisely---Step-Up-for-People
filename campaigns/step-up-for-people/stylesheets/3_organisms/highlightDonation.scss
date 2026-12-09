@@ -1,0 +1,72 @@
+@mixin highlight-donation-theme($theme: primary) {
+	$themeColor: get-theme-color($theme);
+	$accessibleColor: accessible-color($themeColor);
+
+	.highlight-donation {
+		border-color: $themeColor;
+
+		&__title {
+			@include h5;
+		}
+
+		&__amount {
+			@include h4(currentColor);
+		}
+	}
+}
+
+@include highlight-donation-theme();
+
+.highlight-donation {
+	background: transparent;
+	border-width: 0;
+	position: relative;
+	padding: 0 1.25rem 1.25rem;
+	z-index: 1;
+
+	&:after {
+		content: '';
+		@include fill;
+		@include border-radius('small');
+
+		border: get-theme-border-width() solid;
+		border-color: inherit;
+
+		opacity: 0.2;
+		pointer-events: none;
+		z-index: -1;
+	}
+
+	&__title {
+		margin-left: unset;
+		width: auto;
+
+		transform: translate3d(0, -50%, 0);
+		margin-bottom: 0.5rem;
+	}
+
+	&__amount {
+		position: relative;
+		@include background-motif;
+
+		@if global-variable-exists(hasMotif) and $hasMotif {
+			&:before {
+				@include has-shade('is-light', 'text') {
+					border-color: black;
+					opacity: 0.25;
+				}
+			}
+		}
+	}
+}
+
+// add extra spacing
+@if global-variable-exists(hasPillHeadings) and $hasPillHeadings {
+	.donation-stream__top:before {
+		content: '';
+		display: block;
+		@include h6;
+		margin-bottom: 0;
+		height: 0.8333em;
+	}
+}

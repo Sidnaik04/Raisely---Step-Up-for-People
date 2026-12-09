@@ -1,0 +1,5 @@
+.button-row {
+	&:empty {
+		display: none;
+	}
+}

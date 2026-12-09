@@ -1,0 +1,20 @@
+.profile-helper {
+	@include border-radius;
+
+	@if global-variable-exists(hasBoxShadow) and $hasBoxShadow {
+		@include box-shadow;
+		border: none;
+	} @else {
+		border-width: get-theme-border-width();
+	}
+
+	&__item {
+		border-width: get-theme-border-width();
+		@include border-radius('small');
+
+		&__icon.material-icons {
+			font-size: 1.666rem;
+			margin-bottom: 0.2rem;
+		}
+	}
+}

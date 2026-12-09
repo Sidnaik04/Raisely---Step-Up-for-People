@@ -1,0 +1,50 @@
+.share-button {
+	@include border-radius('small');
+	margin-right: 0.75em;
+
+	// reduce spacing before icon when has icon AND label
+	> i:first-child:not(:last-child) {
+		margin-left: -0.25em;
+	}
+
+	> .icon:first-child:not(:last-child) {
+		margin-left: -0.15em;
+	}
+
+	.icon {
+		width: 1em;
+		height: 1em;
+		font-size: 175%;
+	}
+
+	// slightly increase size of link icon
+	&--link {
+		&.share-button--icon i {
+			font-size: 120%;
+		}
+	}
+
+	&--icon {
+		height: auto;
+		justify-content: center;
+
+		border-radius: 50%;
+		padding: 0.666em;
+
+		.icon {
+			font-size: 150%;
+		}
+	}
+
+	&--filled-inverted {
+		background: rgba(white, 0.9);
+		@include box-shadow('close', rgba($primaryDarkest, 0.15));
+
+		@if has-button-style(backdrop-blurred) {
+			@supports (backdrop-filter: blur()) {
+				background: rgba(white, 0.75);
+				backdrop-filter: blur($blurAmount);
+			}
+		}
+	}
+}

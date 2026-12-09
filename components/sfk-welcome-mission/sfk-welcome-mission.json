@@ -1,0 +1,52 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading"
+        },
+        {
+            "id": "body",
+            "type": "textarea",
+            "label": "Body copy"
+        },
+        {
+            "id": "packHeading",
+            "type": "text",
+            "label": "Welcome pack heading"
+        },
+        {
+            "id": "item1",
+            "type": "text",
+            "label": "Pack item 1"
+        },
+        {
+            "id": "item2",
+            "type": "text",
+            "label": "Pack item 2"
+        },
+        {
+            "id": "item3",
+            "type": "text",
+            "label": "Pack item 3"
+        },
+        {
+            "id": "note",
+            "type": "textarea",
+            "label": "Supporting note"
+        },
+        {
+            "id": "ctaLabel",
+            "type": "text",
+            "label": "CTA label",
+            "default": "Register Now"
+        },
+        {
+            "id": "ctaUrl",
+            "type": "text",
+            "label": "CTA URL",
+            "default": "/signup"
+        }
+    ],
+    "uuid": "012453d0-bb03-11f1-aeb1-35082d9a2282"
+}

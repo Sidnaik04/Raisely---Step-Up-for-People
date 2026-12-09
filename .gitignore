@@ -1,0 +1,11 @@
+# Raisely project/account config and credentials — never commit
+.raisely.json
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+
+# Dependencies
+node_modules

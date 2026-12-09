@@ -1,0 +1,42 @@
+.raisely-unified-account-form {
+	@include border-radius;
+
+	@if global-variable-exists(hasBoxShadow) and $hasBoxShadow {
+		border-width: 0;
+		@include box-shadow('far');
+	}
+
+	&__navigation {
+		@include create-tabs('.tabs__tab', white, $primaryColor);
+
+		&.tabs {
+			margin-bottom: 0;
+		}
+
+		.tabs__tab {
+			flex-basis: 33.333%;
+
+			h2 {
+				@include h6;
+				font-style: normal;
+				margin-bottom: 0;
+			}
+		}
+	}
+
+	&__form {
+		text-align: center;
+
+		@include respond(
+			$padding: (
+				2rem,
+				1.5rem,
+				1.25rem,
+			)
+		);
+
+		h2 {
+			@include h5;
+		}
+	}
+}

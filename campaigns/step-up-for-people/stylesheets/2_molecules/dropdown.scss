@@ -1,0 +1,23 @@
+.dropdown__menu {
+	background: white;
+	@include border-radius('small');
+
+	&__caret {
+		border-radius: inherit;
+
+		@if global-variable-exists(hasRoundedCorners) and $hasRoundedCorners {
+			&:before {
+				border-top-left-radius: calc(#{border-radius('small')} * 0.5);
+			}
+		}
+	}
+
+	&__item-link:hover,
+	&__item-link:focus {
+		color: accessible-color($primaryColor);
+	}
+}
+
+.dropdown__tab__label:hover {
+	color: inherit;
+}

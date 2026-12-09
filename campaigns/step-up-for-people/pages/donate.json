@@ -1,0 +1,999 @@
+{
+    "uuid": "e8413882-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/donate",
+    "title": "Donate • {{campaign.name}}",
+    "internalTitle": "Donate",
+    "name": "donate",
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "9f9d62b0-e892-416b-a3d8-f55fdeada31e",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 90,
+                    "verticalMobile": 50
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    },
+                    "fadeDirection": "custom",
+                    "fadeAngle": 226,
+                    "fadeDistance": 35
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "9b7d13d2-ed46-4345-80f5-4901971d70ac",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "left"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Sponsor someone",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 5
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Find a friend to donate to, or make a contribution to the whole campaign.",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": 160,
+                            "topMobile": 160
+                        }
+                    }
+                },
+                {
+                    "uuid": "9d9c1fd3-910b-4483-a540-3139f7d7d4e4",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": []
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "e12219fc-81d7-40f3-b94a-c85e16ce7fff",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 0,
+                    "gutterMobile": 10
+                },
+                "background": {
+                    "color": "#ffffff",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "083dd15f-befe-4299-8fdd-ec40fa89283a",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 7,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyProfileSearch",
+                                        "editable": {
+                                            "searchLabel": {
+                                                "value": "Search for individuals and teams:"
+                                            },
+                                            "type": {
+                                                "value": ""
+                                            },
+                                            "limit": {
+                                                "value": 5
+                                            },
+                                            "sort": {
+                                                "value": "name"
+                                            },
+                                            "order": {
+                                                "value": "asc"
+                                            },
+                                            "filter": {
+                                                "value": []
+                                            },
+                                            "hideInitialResults": {
+                                                "value": true
+                                            },
+                                            "hideOnDesktop": {
+                                                "value": true
+                                            },
+                                            "hideOnTablet": {
+                                                "value": true
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyProfileSearch",
+                                        "editable": {
+                                            "profile": {
+                                                "value": "current"
+                                            },
+                                            "type": {
+                                                "value": ""
+                                            },
+                                            "limit": {
+                                                "value": 5
+                                            },
+                                            "sort": {
+                                                "value": "total"
+                                            },
+                                            "order": {
+                                                "value": "desc"
+                                            },
+                                            "filter": {
+                                                "value": []
+                                            },
+                                            "searchLabel": {
+                                                "value": "Search for individuals and teams:"
+                                            },
+                                            "bottomMargin": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": -105
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 25
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            },
+                                            "hideInitialResults": {
+                                                "value": false
+                                            },
+                                            "hideOnMobile": {
+                                                "value": true
+                                            },
+                                            "padding": {
+                                                "value": {
+                                                    "top": 25,
+                                                    "bottom": 25,
+                                                    "left": 25,
+                                                    "right": 25
+                                                }
+                                            },
+                                            "bgColor": {
+                                                "value": "#ffffff"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": 40,
+                            "bottom": 60,
+                            "bottomMobile": 15,
+                            "topMobile": -30
+                        }
+                    }
+                },
+                {
+                    "uuid": "016944e6-a33b-408a-9925-a9009c251ff2",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 5,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyDonationForm",
+                                        "editable": {
+                                            "title": {
+                                                "value": ""
+                                            },
+                                            "recurring": {
+                                                "value": true
+                                            },
+                                            "perks": {
+                                                "value": true
+                                            },
+                                            "existingCards": {
+                                                "value": true
+                                            },
+                                            "defaultInterval": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            },
+                                            "defaultDonationAmount": {
+                                                "value": true
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": -250,
+                            "bottomMobile": 25,
+                            "bottom": 60,
+                            "topMobile": 0,
+                            "sticky": true
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "9dca4b28-f94c-4b6a-8bc2-80fc121db2ca",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": null,
+                    "verticalMobile": 0
+                },
+                "background": {
+                    "color": "primary-superLight",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                },
+                "customClass": ""
+            },
+            "cells": [
+                {
+                    "uuid": "5ab91a2c-bd9a-43ad-83bf-d0259fe85bc8",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 3
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 60
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 25
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Where does my money go?",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 5
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "All of the money you raise as part of ",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "inline",
+                                            "type": "dynamic-field",
+                                            "data": {
+                                                "value": "{{campaign.name}}",
+                                                "fieldPath": "campaign.name",
+                                                "title": "Campaign Name",
+                                                "example": "<< campaign name >>"
+                                            },
+                                            "nodes": [
+                                                {
+                                                    "object": "text",
+                                                    "leaves": [
+                                                        {
+                                                            "object": "leaf",
+                                                            "text": "",
+                                                            "marks": []
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": " goes directly to our work. Your fundraising makes our mission possible.",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "b63363b1-cc6e-4b02-9fda-c0f52328b0f1",
+            "data": {
+                "spacing": {
+                    "gutter": 20,
+                    "vertical": 20,
+                    "gutterMobile": 10,
+                    "verticalMobile": 30
+                },
+                "background": {
+                    "color": "primary-superLight",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "fccf4b5f-20a3-4d43-9d7e-74d33ded71cb",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 3,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Lorem Ipsum Dolor",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quis negat. Ratio quidem vestra sic cogit.",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": null,
+                            "bottom": 40,
+                            "bottomMobile": 15
+                        },
+                        "padding": 20,
+                        "customClass": null,
+                        "background": {
+                            "color": "primary-lightest"
+                        }
+                    }
+                },
+                {
+                    "uuid": "baa75235-fcc0-47c9-92c5-d6f5f736b08a",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 3,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Dolor Sit Amet",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quis negat. Ratio quidem vestra sic cogit.",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "padding": 20,
+                        "customClass": null,
+                        "background": {
+                            "color": "primary-lightest"
+                        },
+                        "spacing": {
+                            "topMobile": null,
+                            "bottomMobile": 15,
+                            "bottom": 40
+                        }
+                    }
+                },
+                {
+                    "uuid": "1214f19c-d664-494e-b053-802138bc4a43",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 3,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Consectetur Adipiscing",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quis negat. Ratio quidem vestra sic cogit.",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "padding": 20,
+                        "customClass": null,
+                        "background": {
+                            "color": "primary-lightest"
+                        },
+                        "spacing": {
+                            "bottomMobile": 15,
+                            "bottom": 40
+                        }
+                    }
+                },
+                {
+                    "uuid": "a344b5b5-8c61-4be1-ae82-80c30e3e5924",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 3,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Elit Quis Negat",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quis negat. Ratio quidem vestra sic cogit.",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "customClass": null,
+                        "padding": 20,
+                        "background": {
+                            "color": "primary-lightest"
+                        },
+                        "spacing": {
+                            "bottom": 40,
+                            "bottomMobile": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "741fd663-8e4e-4b61-84b2-08c36fe833db",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 70
+                },
+                "background": {
+                    "color": "secondary-lightest",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "5b0a0639-be6e-48ad-8d68-8269c7c3a381",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 3
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            },
+                                            "topMarginMobile": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": 25
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 15
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "What are you waiting for?",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyButtonRow",
+                                        "editable": {
+                                            "align": {
+                                                "value": "center"
+                                            },
+                                            "1label": {
+                                                "value": "Take the Challenge"
+                                            },
+                                            "1theme": {
+                                                "value": "cta"
+                                            },
+                                            "1href": {
+                                                "value": "/signup"
+                                            },
+                                            "1extraClass": {
+                                                "value": ""
+                                            },
+                                            "2label": {
+                                                "value": ""
+                                            },
+                                            "2theme": {
+                                                "value": "primary"
+                                            },
+                                            "2href": {
+                                                "value": "/"
+                                            },
+                                            "2extraClass": {
+                                                "value": ""
+                                            },
+                                            "3label": {
+                                                "value": ""
+                                            },
+                                            "3theme": {
+                                                "value": "primary"
+                                            },
+                                            "3href": {
+                                                "value": "/"
+                                            },
+                                            "3extraClass": {
+                                                "value": ""
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": null,
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": false,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

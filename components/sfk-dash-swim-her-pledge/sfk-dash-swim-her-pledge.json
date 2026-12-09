@@ -1,0 +1,44 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading",
+            "default": "My Swim Hero Pledge"
+        },
+        {
+            "id": "pledgeTarget",
+            "type": "text",
+            "label": "Pledge target (dollars)",
+            "default": "1330"
+        },
+        {
+            "id": "promptText",
+            "type": "textarea",
+            "label": "Prompt text (before pledge)"
+        },
+        {
+            "id": "pledgedText",
+            "type": "textarea",
+            "label": "Text after pledging (goal raised, not yet reached)"
+        },
+        {
+            "id": "completeText",
+            "type": "textarea",
+            "label": "Text after hitting pledge amount"
+        },
+        {
+            "id": "pledgeLabel",
+            "type": "text",
+            "label": "Pledge button label",
+            "default": "Make the Pledge"
+        },
+        {
+            "id": "shareLabel",
+            "type": "text",
+            "label": "Share button label",
+            "default": "Share on Facebook"
+        }
+    ],
+    "uuid": "594915f0-c15c-11f1-afb0-2d5a49672b74"
+}

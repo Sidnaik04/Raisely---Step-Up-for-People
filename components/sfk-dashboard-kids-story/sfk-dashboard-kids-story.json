@@ -1,0 +1,17 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading",
+            "default": "Meet Our Kids"
+        },
+        {
+            "id": "intro",
+            "type": "textarea",
+            "label": "Intro text",
+            "default": "Meet the brave kids you’ll be helping by swimming and fundraising this November."
+        }
+    ],
+    "uuid": "43db8380-c150-11f1-8768-17a6c92ef46d"
+}

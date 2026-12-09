@@ -1,0 +1,5 @@
+.video-wrapper {
+	@include border-radius('large');
+	overflow: hidden;
+	border: get-theme-border-width() solid $primaryColor;
+}

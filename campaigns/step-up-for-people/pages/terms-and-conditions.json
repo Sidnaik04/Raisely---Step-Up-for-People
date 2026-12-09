@@ -1,0 +1,668 @@
+{
+    "uuid": "e8413891-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/terms-and-conditions",
+    "title": "Terms & Conditions • {{campaign.name}}",
+    "internalTitle": "Terms & Conditions",
+    "name": null,
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "a17c3449-1891-4488-9911-b73054009bbc",
+            "data": {
+                "spacing": {
+                    "gutter": null,
+                    "vertical": 30,
+                    "gutterTablet": 15,
+                    "gutterMobile": 10,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    }
+                },
+                "customClass": "row--inset",
+                "hideOnMobile": false
+            },
+            "cells": [
+                {
+                    "uuid": "d2631a5f-4f6b-42b8-88bd-d9dcba1513d8",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 140
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 0
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Terms & Conditions ",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "abe7a74b-ff79-462c-bb8f-dcfeb7a59f90",
+            "data": {
+                "spacing": {
+                    "gutter": null,
+                    "vertical": 40,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "9bd49014-7ae7-4066-a427-48ede375e111",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 5
+                                            },
+                                            "color": {
+                                                "value": "primary-darker"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": 0
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. At hoc in eo M. Deprehensus omnem poenam contemnet. Cupiditates non Epicuri divisione finiebat, sed sua satietate.Lorem ipsum dolor sit amet, consectetur adipiscing el",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "dcc20724-f7b2-4aaf-9f43-1b0fdc93fdcb",
+            "data": {
+                "spacing": {
+                    "gutter": 40,
+                    "vertical": 40,
+                    "verticalMobile": 25,
+                    "gutterMobile": 10
+                },
+                "background": {
+                    "color": "secondary-superLight",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "c9d607bc-96cf-4c1c-8d62-e84e4196f6f6",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": "secondary-darkest"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "The Challenge",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "ol_list",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "block",
+                                            "type": "list_item",
+                                            "data": {},
+                                            "nodes": [
+                                                {
+                                                    "object": "block",
+                                                    "type": "paragraph",
+                                                    "data": {},
+                                                    "nodes": [
+                                                        {
+                                                            "object": "text",
+                                                            "leaves": [
+                                                                {
+                                                                    "object": "leaf",
+                                                                    "text": "Putabam equidem satis, inquit, me dixisse. Videamus animi partes, quarum est conspectus illustrior; Istic sum, inquit. Explanetur igitur.",
+                                                                    "marks": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "block",
+                                            "type": "list_item",
+                                            "data": {},
+                                            "nodes": [
+                                                {
+                                                    "object": "block",
+                                                    "type": "paragraph",
+                                                    "data": {},
+                                                    "nodes": [
+                                                        {
+                                                            "object": "text",
+                                                            "leaves": [
+                                                                {
+                                                                    "object": "leaf",
+                                                                    "text": "Esse enim, nisi eris, non potes. Sed virtutem ipsam inchoavit, nihil amplius. Non potes, nisi retexueris illa. Hoc ipsum elegantius poni meliusque potuit.",
+                                                                    "marks": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "block",
+                                            "type": "list_item",
+                                            "data": {},
+                                            "nodes": [
+                                                {
+                                                    "object": "block",
+                                                    "type": "paragraph",
+                                                    "data": {},
+                                                    "nodes": [
+                                                        {
+                                                            "object": "text",
+                                                            "leaves": [
+                                                                {
+                                                                    "object": "leaf",
+                                                                    "text": "Duo Reges: constructio interrete. Istam voluptatem perpetuam quis potest praestare sapienti? Qui convenit?",
+                                                                    "marks": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "block",
+                                            "type": "list_item",
+                                            "data": {},
+                                            "nodes": [
+                                                {
+                                                    "object": "block",
+                                                    "type": "paragraph",
+                                                    "data": {},
+                                                    "nodes": [
+                                                        {
+                                                            "object": "text",
+                                                            "leaves": [
+                                                                {
+                                                                    "object": "leaf",
+                                                                    "text": "Quamquam tu hanc copiosiorem etiam soles dicere. Sequitur disserendi ratio cognitioque naturae; Est enim effectrix multarum et magnarum voluptatum. Sed in rebus apertissimis nimium longi sumus.",
+                                                                    "marks": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "block",
+                                            "type": "list_item",
+                                            "data": {},
+                                            "nodes": [
+                                                {
+                                                    "object": "block",
+                                                    "type": "paragraph",
+                                                    "data": {},
+                                                    "nodes": [
+                                                        {
+                                                            "object": "text",
+                                                            "leaves": [
+                                                                {
+                                                                    "object": "leaf",
+                                                                    "text": "Quis hoc dicit? Facillimum id quidem est, inquam. Tum Torquatus: Prorsus, inquit, assentior;",
+                                                                    "marks": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "54aba732-7783-43cf-b6db-4b6eed1ee4cb",
+            "data": {
+                "spacing": {
+                    "gutter": 40,
+                    "vertical": 40,
+                    "verticalMobile": 25,
+                    "gutterMobile": 10
+                },
+                "background": {
+                    "color": "primary-darker",
+                    "textColor": "#ffffff",
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "e8fb1c66-ae75-4131-b8f7-860f2dc19a2c",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": "primary-superLight"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "User Conduct",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "ol_list",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "block",
+                                            "type": "list_item",
+                                            "data": {},
+                                            "nodes": [
+                                                {
+                                                    "object": "block",
+                                                    "type": "paragraph",
+                                                    "data": {},
+                                                    "nodes": [
+                                                        {
+                                                            "object": "text",
+                                                            "leaves": [
+                                                                {
+                                                                    "object": "leaf",
+                                                                    "text": "Putabam equidem satis, inquit, me dixisse. Videamus animi partes, quarum est conspectus illustrior; Istic sum, inquit. Explanetur igitur.",
+                                                                    "marks": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "block",
+                                            "type": "list_item",
+                                            "data": {},
+                                            "nodes": [
+                                                {
+                                                    "object": "block",
+                                                    "type": "paragraph",
+                                                    "data": {},
+                                                    "nodes": [
+                                                        {
+                                                            "object": "text",
+                                                            "leaves": [
+                                                                {
+                                                                    "object": "leaf",
+                                                                    "text": "Esse enim, nisi eris, non potes. Sed virtutem ipsam inchoavit, nihil amplius. Non potes, nisi retexueris illa. Hoc ipsum elegantius poni meliusque potuit.",
+                                                                    "marks": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "block",
+                                            "type": "list_item",
+                                            "data": {},
+                                            "nodes": [
+                                                {
+                                                    "object": "block",
+                                                    "type": "paragraph",
+                                                    "data": {},
+                                                    "nodes": [
+                                                        {
+                                                            "object": "text",
+                                                            "leaves": [
+                                                                {
+                                                                    "object": "leaf",
+                                                                    "text": "Duo Reges: constructio interrete. Istam voluptatem perpetuam quis potest praestare sapienti? Qui convenit?",
+                                                                    "marks": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "block",
+                                            "type": "list_item",
+                                            "data": {},
+                                            "nodes": [
+                                                {
+                                                    "object": "block",
+                                                    "type": "paragraph",
+                                                    "data": {},
+                                                    "nodes": [
+                                                        {
+                                                            "object": "text",
+                                                            "leaves": [
+                                                                {
+                                                                    "object": "leaf",
+                                                                    "text": "Quamquam tu hanc copiosiorem etiam soles dicere. Sequitur disserendi ratio cognitioque naturae; Est enim effectrix multarum et magnarum voluptatum. Sed in rebus apertissimis nimium longi sumus.",
+                                                                    "marks": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "block",
+                                            "type": "list_item",
+                                            "data": {},
+                                            "nodes": [
+                                                {
+                                                    "object": "block",
+                                                    "type": "paragraph",
+                                                    "data": {},
+                                                    "nodes": [
+                                                        {
+                                                            "object": "text",
+                                                            "leaves": [
+                                                                {
+                                                                    "object": "leaf",
+                                                                    "text": "Quis hoc dicit? Facillimum id quidem est, inquam. Tum Torquatus: Prorsus, inquit, assentior;",
+                                                                    "marks": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "2f465f19-28ba-470d-a5fe-b8945595b99f",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 40,
+                    "gutterMobile": 10,
+                    "verticalMobile": 25,
+                    "gutterTablet": 0
+                },
+                "background": {
+                    "color": "primary-superLight",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                },
+                "customClass": ""
+            },
+            "cells": [
+                {
+                    "uuid": "c680aaca-b69d-4f1a-8f54-4c9668aee625",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": "primary-darkest"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Accordion Row",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyAccordion",
+                                        "editable": {
+                                            "text": {
+                                                "value": "Default text"
+                                            },
+                                            "bottomMargin": {
+                                                "value": null
+                                            },
+                                            "items": {
+                                                "value": [
+                                                    {
+                                                        "title": "Other question 1",
+                                                        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Facillimum id quidem est, inquam. Minime vero, inquit ille, consentit. Sed quod proximum fuit non vidit. Quid dubitas igitur mutare principia naturae? Duo Reges: constructio interrete. "
+                                                    },
+                                                    {
+                                                        "title": "Other question 2",
+                                                        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Facillimum id quidem est, inquam. Minime vero, inquit ille, consentit. Sed quod proximum fuit non vidit. Quid dubitas igitur mutare principia naturae? Duo Reges: constructio interrete. "
+                                                    },
+                                                    {
+                                                        "title": "Other question 3",
+                                                        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Facillimum id quidem est, inquam. Minime vero, inquit ille, consentit. Sed quod proximum fuit non vidit. Quid dubitas igitur mutare principia naturae? Duo Reges: constructio interrete. "
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": null,
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": false,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

@@ -1,0 +1,17 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading",
+            "default": "Impact Levels"
+        },
+        {
+            "id": "footerNote",
+            "type": "textarea",
+            "label": "Footer note",
+            "default": "*Participants receive rewards for their current level and all previous levels. Rewards are sent after the campaign closes."
+        }
+    ],
+    "uuid": "01425410-c14e-11f1-ac3b-1f06bcd42908"
+}

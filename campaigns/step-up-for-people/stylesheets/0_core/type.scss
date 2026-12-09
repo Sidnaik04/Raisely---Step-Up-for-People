@@ -1,0 +1,11 @@
+h1 {
+	@include responsive-font-size($heading1FontSize, 0.6);
+}
+
+h2 {
+	@include responsive-font-size($heading2FontSize, 0.666);
+}
+
+h6 {
+	@include responsive-font-size($heading6FontSize, 1);
+}

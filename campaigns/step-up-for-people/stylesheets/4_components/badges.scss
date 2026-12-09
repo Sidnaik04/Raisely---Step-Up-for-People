@@ -1,0 +1,7 @@
+.badges {
+	@if $boxShadow {
+		&__badge__icon {
+			@include box-shadow('closest');
+		}
+	}
+}

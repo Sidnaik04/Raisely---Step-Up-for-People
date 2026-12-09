@@ -1,0 +1,461 @@
+{
+    "uuid": "e8413883-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/faqs",
+    "title": "FAQs • {{campaign.name}}",
+    "internalTitle": "FAQs",
+    "name": null,
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "6c089058-602f-4310-9a05-545160129173",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 40,
+                    "verticalMobile": 50
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    },
+                    "fadeDirection": "custom",
+                    "fadeAngle": 220,
+                    "fadeDistance": 30
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "fe6ba61c-022d-438d-baa2-ebc0b3c29876",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "left"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "FAQs",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": 160,
+                            "topMobile": 160
+                        }
+                    }
+                },
+                {
+                    "uuid": "880532a7-7ebb-4900-a7ee-f5e19fe6c78e",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": []
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "96efd0a0-df39-40f4-9e6b-e3ed53991f93",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 40,
+                    "gutterMobile": 10,
+                    "verticalMobile": 20,
+                    "gutterTablet": 0
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "25419ef3-99e7-4135-9500-e47063f9c7a9",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Challenge Questions",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyAccordion",
+                                        "editable": {
+                                            "text": {
+                                                "value": "Default text"
+                                            },
+                                            "bottomMargin": {
+                                                "value": null
+                                            },
+                                            "items": {
+                                                "value": [
+                                                    {
+                                                        "title": "How do I sign up?",
+                                                        "body": "Signing up is nice and easy. You just need to be at least 18 years old. Click on the \"Sign up\" button and fill out your name, email, choose a fundraising goal and upload a pic of you! We'll then log you into your fundraising dashboard to start your campaign."
+                                                    },
+                                                    {
+                                                        "title": "Can I form a team?",
+                                                        "body": "You sure can! A team is a great way to fundraise with friends and family. Create a team when you sign up, or afterwards from your fundraising dashboard."
+                                                    },
+                                                    {
+                                                        "title": "How do I receive donations?",
+                                                        "body": "If it's your first time fundraising, asking for donations can be daunting. But don't be scared, friends and family want to support you! Just explain what you're doing and why you're doing it, then ask. If you don't get any donations the first time, you can always ask again later."
+                                                    },
+                                                    {
+                                                        "title": "How do I thank my donors?",
+                                                        "body": "Getting donations is exciting, but make sure you say thanks! You can thank your donors by logging into your fundraising dashboard, scrolling down to your donation feed, and clicking the little heart icon. Write a message, and we'll send it to your donor on your behalf."
+                                                    },
+                                                    {
+                                                        "title": "How do I get into my account?",
+                                                        "body": "Can't log in? No good! It's easy to reset your password though. Just head to the login page and click \"Forgot your password?\". It'll send you an email, then you'll be on your way. If you didn't receive the email make sure you check your junk or spam folder. It might take a few minutes to arrive."
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "644700fe-ba77-40fc-8cf9-d3c3564234cf",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 40,
+                    "gutterMobile": 10,
+                    "verticalMobile": 20,
+                    "gutterTablet": 0
+                },
+                "background": {
+                    "color": "primary-darker",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "f04df128-4c56-483a-94d1-0bcd16889bb8",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": "primary-superLight"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Fundraising Questions",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyAccordion",
+                                        "editable": {
+                                            "text": {
+                                                "value": "Default text"
+                                            },
+                                            "bottomMargin": {
+                                                "value": null
+                                            },
+                                            "items": {
+                                                "value": [
+                                                    {
+                                                        "title": "What are my fundraising badges?",
+                                                        "body": "Badges are how we recognise you for being awesome! You'll be awarded them automatically, and all your donors can see how much of a superstar you are."
+                                                    },
+                                                    {
+                                                        "title": "How do I donate to myself?",
+                                                        "body": "Donating to yourself is a great way to get started. It'll show donors that your commited, and you've broken the ice by going first. In your dashboard just click \"Sponsor myself\" to chip in to your campaign."
+                                                    },
+                                                    {
+                                                        "title": "How do I convince people to donate?",
+                                                        "body": "When you're talking about why you are fundraising, make sure you speak personally. People are chipping in, because this cause is important to you. Tell a personal story about why you've taken this incredible step to fundraise for us."
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "6802f345-0b16-4245-a113-e262b0431c61",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 40,
+                    "gutterMobile": 10,
+                    "verticalMobile": 20,
+                    "gutterTablet": 0
+                },
+                "background": {
+                    "color": "primary-superLight",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "d4807f59-d0fd-4052-82a5-744b1b5971b8",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Other Questions",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyAccordion",
+                                        "editable": {
+                                            "text": {
+                                                "value": "Default text"
+                                            },
+                                            "bottomMargin": {
+                                                "value": null
+                                            },
+                                            "items": {
+                                                "value": [
+                                                    {
+                                                        "title": "Can I share a page with my family?",
+                                                        "body": "Absolutely! You can create a fundraising page for your whole family if you like. Or, if you each want your own page then you can form a team and we'll tally your fundraising together."
+                                                    },
+                                                    {
+                                                        "title": "Someone gave me cash, what do I do?",
+                                                        "body": "Don't worry, it often happens. Just <a href=\"/contact\">get in touch with us</a> and we'll help you bank that, and make sure it shows on your fundraising page."
+                                                    },
+                                                    {
+                                                        "title": "How can I get in touch with you?",
+                                                        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Facillimum id quidem est, inquam. Minime vero, inquit ille, consentit. Sed quod proximum fuit non vidit. Quid dubitas igitur mutare principia naturae? Duo Reges: constructio interrete. "
+                                                    },
+                                                    {
+                                                        "title": "What if I want to cancel my page?",
+                                                        "body": "That's ok, things come up! Just <a href=\"/contact\">get in touch</a> and we can remove your fundraising page from the campaign."
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": null,
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": false,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

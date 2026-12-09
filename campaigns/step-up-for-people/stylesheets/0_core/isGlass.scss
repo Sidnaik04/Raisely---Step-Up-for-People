@@ -1,0 +1,139 @@
+@mixin supports-glass {
+	@if global-variable-exists(isGlassy) and $isGlassy {
+		@supports (--var: something) {
+			@content;
+		}
+	}
+}
+
+@mixin apply-glassy-blur($blur: 10px, $inner: false) {
+	$el: if($inner, '&:before, &:after', '&');
+
+	#{$el} {
+		-webkit-backdrop-filter: blur(#{$blur});
+		backdrop-filter: blur(#{$blur});
+	}
+
+	@supports (backdrop-filter: blur(1px)) {
+		&:before {
+			opacity: 0.7;
+		}
+	}
+}
+
+@mixin glassify($color: white, $blur: false, $shadow: false) {
+	@include supports-glass {
+		background-color: unset;
+		position: relative;
+
+		&:before,
+		&:after {
+			content: '';
+			@include full;
+			border-radius: inherit;
+			pointer-events: none;
+			z-index: -1;
+			color: $color;
+			box-sizing: border-box;
+
+			@if str-index('#{&}', 'col') {
+				.page--is-editor & {
+					z-index: initial;
+				}
+			}
+		}
+
+		&:before {
+			background: currentColor;
+			opacity: 0.975;
+
+			@supports (-webkit-mask: url()) or (mask: url()) {
+				opacity: 1;
+				-webkit-mask: linear-gradient(
+						40deg,
+						rgba(black, 0.975) 750px,
+						rgba(black, 0.85)
+					)
+					no-repeat top right / 1200px 100%;
+				mask: linear-gradient(40deg, black 750px, rgba(black, 0.5))
+					no-repeat top right / 1200px 100%;
+			}
+		}
+
+		&:after {
+			border: 2px solid currentColor;
+			opacity: 0.5;
+
+			box-shadow: inset 1px 3px 40px currentColor,
+				inset 0 -2px 6px 1px rgba($darkColor, 0.05),
+				inset 0 0 1px 1px currentColor, inset 1px 3px 40px currentColor;
+
+			@supports (-webkit-mask: url()) or (mask: url()) {
+				opacity: 0.75;
+				-webkit-mask: linear-gradient(
+					-120deg,
+					black 50%,
+					rgba(black, 0.25)
+				);
+				mask: linear-gradient(-120deg, black 50%, rgba(black, 0.25));
+			}
+		}
+
+		@at-root .col--background-is-white .col__container,
+			&.block--background-is-white {
+			box-shadow: box-shadow('far', rgba($darkColor, 0.15));
+		}
+
+		@if $shadow {
+			box-shadow: box-shadow('far', rgba($darkColor, 0.15));
+		}
+
+		@if $blur {
+			@include apply-glassy-blur(
+				if(
+					type-of($blur) == string or type-of($blur) == bool,
+					10px,
+					$blur
+				)
+			);
+		}
+
+		@if $color == currentColor or $color == inherit {
+			&:before {
+				opacity: 0.2;
+
+				@if $blur {
+					@supports (backdrop-filter: blur(1px)) {
+						&:before {
+							opacity: 0.1;
+						}
+					}
+				}
+			}
+
+			&:after {
+				opacity: 0.15;
+			}
+		}
+
+		&.raisely-blockwrapper:empty:before,
+		&.raisely-blockwrapper:empty:after {
+			content: none;
+		}
+	}
+}
+
+[class*='block--background'],
+[class*='col--background'] .col__container {
+	@include glassify(var(--bg-color));
+}
+
+// @for $i from 1 through length($campaignShades) {
+// 	$shade: nth($campaignShades, $i);
+
+// 	@include has-shade($shade, background, $levels: (col, block)) {
+// 		$dark: color-darken(nth($campaignColors, $i), 30);
+// 		box-shadow: box-shadow('far', rgba($dark, 0.15)),
+// 			0 0 0 1px rgba($dark, 0.05);
+// 	}
+// }

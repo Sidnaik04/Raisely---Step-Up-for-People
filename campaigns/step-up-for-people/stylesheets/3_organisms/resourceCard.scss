@@ -1,0 +1,22 @@
+.resource-card {
+	@include border-radius;
+
+	@if global-variable-exists(hasBoxShadow) and $hasBoxShadow {
+		@include box-shadow;
+		border-width: 0;
+
+		@include respond-to('mobile', true) {
+			border-width: 1px;
+		}
+	} @else {
+		border-width: get-theme-border-width();
+		border-color: $primarySuperLight;
+	}
+
+	&:hover,
+	&:focus {
+		$hoverColor: $primaryDarker;
+		border-color: $hoverColor;
+		@include box-shadow('default', rgba($hoverColor, 0.25));
+	}
+}

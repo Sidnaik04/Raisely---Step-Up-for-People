@@ -1,0 +1,125 @@
+.donation-stream {
+	&--direction {
+		&-vertical {
+			.donation-stream {
+				&__item {
+					padding: 0;
+					margin-bottom: 1.25em;
+
+					&:last-of-type {
+						margin-bottom: 0;
+					}
+				}
+			}
+
+			.donation-tile {
+				padding: 0;
+
+				&--can-thank {
+					padding-right: 25px;
+
+					.donation-thank-you-form {
+						&:after {
+							content: '';
+							display: block;
+							height: 0.5em;
+							max-height: 0;
+							transition: max-height 0.3s $easeOut;
+							will-change: max-height;
+						}
+
+						&--active:after {
+							max-height: 0.5em;
+						}
+					}
+				}
+
+				&__content__activity {
+					font-size: 1.25em;
+				}
+			}
+		}
+
+		&-horizontal {
+			@supports (mask-image: linear-gradient(to right, black, black)) or
+				(-webkit-mask-image: linear-gradient(to right, black, black)) {
+				// add fade out mask
+				$gutter: 1.5rem;
+
+				padding: 0 $gutter;
+				margin: 0 -#{$gutter};
+				width: calc(100% + #{$gutter * 2});
+
+				-webkit-mask-image: linear-gradient(
+					to right,
+					transparent,
+					black #{$gutter * 1.5},
+					black calc(100% - #{$gutter * 1.5}),
+					transparent
+				);
+				mask-image: linear-gradient(
+					to right,
+					transparent,
+					black #{$gutter * 1.5},
+					black calc(100% - #{$gutter * 1.5}),
+					transparent
+				);
+			}
+
+			.donation-stream {
+				&__track .donation-tile {
+					align-items: center;
+				}
+
+				&__item {
+					padding: 0;
+					margin-right: 2.5rem;
+
+					@if global-variable-exists(hasCircularIcons) and
+						$hasCircularIcons
+					{
+						margin-right: 3rem;
+					}
+
+					@include respond-to('mobile') {
+						margin-right: 1.5rem;
+					}
+				}
+			}
+
+			.donation-tile {
+				padding: 0;
+
+				@if global-variable-exists(hasCircularIcons) and
+					$hasCircularIcons
+				{
+					&__amount {
+						$size: 3.75em;
+						font-size: 1.15rem;
+						padding: 0.5em;
+						min-width: $size;
+						height: $size;
+
+						margin-right: 10px;
+
+						display: flex;
+						align-items: center;
+						justify-content: center;
+
+						border-radius: 50%;
+
+						@include glassify(currentColor);
+
+						&:before,
+						&:after {
+							width: $size;
+							right: unset;
+							left: calc(50% - #{$size/2});
+							opacity: 0.1;
+						}
+					}
+				}
+			}
+		}
+	}
+}

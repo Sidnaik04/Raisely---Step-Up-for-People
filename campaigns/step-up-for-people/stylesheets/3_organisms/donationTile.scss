@@ -1,0 +1,81 @@
+.donation-tile {
+	flex-wrap: wrap;
+
+	&__amount {
+		@include h4;
+		flex-basis: 5ch;
+		margin-bottom: 0;
+		margin-right: 15px;
+
+		.donation-stream--direction-horizontal & {
+			flex-basis: auto;
+		}
+
+		span {
+			display: inline-block;
+			line-height: 1;
+			position: relative;
+			@include background-motif;
+
+			@if global-variable-exists(hasMotif) and $hasMotif {
+				&:before {
+					@include has-shade('is-light', 'text') {
+						border-color: black;
+						opacity: 0.25;
+					}
+				}
+			}
+		}
+	}
+
+	&__content {
+		display: flex;
+		flex-direction: column;
+		flex-wrap: wrap;
+		flex-basis: calc(100% - #{5ch * 4} - 15px);
+
+		&__donor {
+			font-weight: 800;
+		}
+
+		&__timestamp {
+			opacity: 0.75;
+			font-style: italic;
+			font-weight: bold;
+			font-family: $numberFontFamily;
+			order: 1;
+			margin-top: 0.25em;
+		}
+
+		& &__message {
+			font-size: 1em;
+			margin-top: 0.25em;
+
+			em {
+				font-style: normal;
+			}
+		}
+
+		&__resend.button {
+			margin: 0.25rem 0;
+		}
+	}
+
+	&__content__resend:not(.override) {
+		&:before {
+			content: none;
+		}
+
+		&:hover:not(.override),
+		&:active:not(.override) {
+			background: rgba(0, 0, 0, 0.9);
+			color: white;
+		}
+	}
+
+	&--can-thank {
+		@include respond-to('mobile', true) {
+			padding: 0;
+		}
+	}
+}

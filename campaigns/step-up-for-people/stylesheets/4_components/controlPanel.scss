@@ -1,0 +1,27 @@
+.control-panel {
+	@include border-radius;
+
+	@if global-variable-exists(hasBoxShadow) and $hasBoxShadow {
+		border: 0;
+		@include box-shadow;
+	} @else {
+		border-width: get-theme-border-width();
+	}
+
+	&__tabs {
+		@include create-tabs('.control-panel__tab', false);
+	}
+
+	&__donation-form {
+		box-shadow: none;
+		background: transparent;
+	}
+
+	.share-button--filled-inverted {
+		backdrop-filter: none;
+
+		&:not(:hover):not(:focus) {
+			background: white;
+		}
+	}
+}

@@ -1,0 +1,48 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Story heading",
+            "default": "Meet Aubrey and her family"
+        },
+        {
+            "id": "body",
+            "type": "textarea",
+            "label": "Story body (separate paragraphs with a blank line)"
+        },
+        {
+            "id": "quote",
+            "type": "textarea",
+            "label": "Quote (optional)"
+        },
+        {
+            "id": "image",
+            "type": "image",
+            "label": "Story image"
+        },
+        {
+            "id": "imageAlt",
+            "type": "text",
+            "label": "Image alt text",
+            "default": "Family story"
+        },
+        {
+            "id": "layout",
+            "type": "select",
+            "label": "Layout",
+            "default": "image-left",
+            "options": [
+                {
+                    "label": "Image left",
+                    "value": "image-left"
+                },
+                {
+                    "label": "Image right",
+                    "value": "image-right"
+                }
+            ]
+        }
+    ],
+    "uuid": "07eca000-bb03-11f1-ace5-0b44f9c8fadd"
+}

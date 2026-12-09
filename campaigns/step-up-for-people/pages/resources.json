@@ -1,0 +1,597 @@
+{
+    "uuid": "e841388b-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/resources",
+    "title": "Resources • {{campaign.name}}",
+    "internalTitle": "Resources",
+    "name": null,
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "e2e8eb88-c237-4a87-935f-e467ca8bdddc",
+            "data": {
+                "spacing": {
+                    "gutter": 20,
+                    "vertical": 30,
+                    "gutterTablet": 15,
+                    "gutterMobile": 12.5,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    }
+                },
+                "customClass": "row--inset"
+            },
+            "cells": [
+                {
+                    "uuid": "152828b8-1bf8-4881-a128-b1e6d7b00db2",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 140
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Resources",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "daf3ab1b-b2e4-46e5-be6f-bb33b7f99897",
+            "data": {
+                "spacing": {
+                    "gutter": 60,
+                    "vertical": 40,
+                    "gutterTablet": 30,
+                    "verticalMobile": 20,
+                    "gutterMobile": 10
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                },
+                "customClass": "row--width-medium"
+            },
+            "cells": [
+                {
+                    "uuid": "dc6d9da5-deb4-4e3b-ab13-f61bf7b9fcba",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 12,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": "primary-superLight"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "For Everyone",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyResourceList",
+                                        "editable": {
+                                            "resources": {
+                                                "value": [
+                                                    {
+                                                        "title": "Example Resource",
+                                                        "description": "This is an example resource that will help your fundraisers",
+                                                        "file": "https://raisely-images.imgix.net/charity-challenge/uploads/example-resource-pdf-168a8d.pdf"
+                                                    },
+                                                    {
+                                                        "title": "Example Resource",
+                                                        "description": "This is an example resource that will help your fundraisers",
+                                                        "file": "https://raisely-images.imgix.net/charity-challenge/uploads/example-resource-pdf-168a8d.pdf"
+                                                    },
+                                                    {
+                                                        "title": "Example Resource",
+                                                        "description": "This is an example resource that will help your fundraisers",
+                                                        "file": "https://raisely-images.imgix.net/charity-challenge/uploads/example-resource-pdf-168a8d.pdf"
+                                                    },
+                                                    {
+                                                        "title": "Example Resource",
+                                                        "description": "This is an example resource that will help your fundraisers",
+                                                        "file": "https://raisely-images.imgix.net/charity-challenge/uploads/example-resource-pdf-168a8d.pdf"
+                                                    }
+                                                ]
+                                            },
+                                            "layout": {
+                                                "value": "grid"
+                                            },
+                                            "topMargin": {
+                                                "value": 15
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 10
+                                            }
+                                        },
+                                        "layout": {
+                                            "value": "grid"
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "183bc96a-90c7-499d-863a-a3aa2597df4a",
+            "data": {
+                "spacing": {
+                    "gutter": 60,
+                    "vertical": 40,
+                    "gutterTablet": 30,
+                    "verticalMobile": 20,
+                    "gutterMobile": 10
+                },
+                "background": {
+                    "color": "primary",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                },
+                "customClass": "row--width-medium"
+            },
+            "cells": [
+                {
+                    "uuid": "b77b9962-b6ae-405a-ad74-d76047ec9a81",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 12,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": "secondary"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "For Individuals",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyResourceList",
+                                        "editable": {
+                                            "resources": {
+                                                "value": [
+                                                    {
+                                                        "title": "Example Resource",
+                                                        "description": "This is an example resource that will help your Individual fundraisers",
+                                                        "file": "https://raisely-images.imgix.net/charity-challenge/uploads/example-resource-pdf-168a8d.pdf"
+                                                    },
+                                                    {
+                                                        "title": "Example Resource",
+                                                        "description": "This is an example resource that will help your Individual fundraisers",
+                                                        "file": "https://raisely-images.imgix.net/charity-challenge/uploads/example-resource-pdf-168a8d.pdf"
+                                                    }
+                                                ]
+                                            },
+                                            "layout": {
+                                                "value": "grid"
+                                            },
+                                            "topMargin": {
+                                                "value": 15
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 10
+                                            }
+                                        },
+                                        "layout": {
+                                            "value": "grid"
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "7dbff2b3-29bf-4b58-8ac0-ff7b5986e74b",
+            "data": {
+                "spacing": {
+                    "gutter": 60,
+                    "vertical": 40,
+                    "gutterTablet": 30,
+                    "verticalMobile": 20,
+                    "gutterMobile": 10
+                },
+                "background": {
+                    "color": "primary-superLight",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                },
+                "customClass": "row--width-medium row--overlap-bottom"
+            },
+            "cells": [
+                {
+                    "uuid": "32bd22fb-3787-40c3-a945-ca85a618908f",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 12,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 6
+                                            },
+                                            "color": {
+                                                "value": "primary"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "For Teams",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyResourceList",
+                                        "editable": {
+                                            "resources": {
+                                                "value": [
+                                                    {
+                                                        "title": "Example Resource",
+                                                        "description": "This is an example resource that will help your Team fundraisers",
+                                                        "file": "https://raisely-images.imgix.net/charity-challenge/uploads/example-resource-pdf-168a8d.pdf"
+                                                    },
+                                                    {
+                                                        "title": "Example Resource",
+                                                        "description": "This is an example resource that will help your Team fundraisers",
+                                                        "file": "https://raisely-images.imgix.net/charity-challenge/uploads/example-resource-pdf-168a8d.pdf"
+                                                    },
+                                                    {
+                                                        "title": "Example Resource",
+                                                        "description": "This is an example resource that will help your Team fundraisers",
+                                                        "file": "https://raisely-images.imgix.net/charity-challenge/uploads/example-resource-pdf-168a8d.pdf"
+                                                    }
+                                                ]
+                                            },
+                                            "layout": {
+                                                "value": "grid"
+                                            },
+                                            "topMargin": {
+                                                "value": 15
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 10
+                                            }
+                                        },
+                                        "layout": {
+                                            "value": "grid"
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "45f00458-e234-4276-b916-669a016d9a71",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 60,
+                    "verticalMobile": 35
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 75,
+                    "responsive": {
+                        "desktop": {
+                            "url": "https://raisely-images.imgix.net/charity-challenge/uploads/signup-row-jpg-6c8d4b.jpg"
+                        }
+                    },
+                    "fixed": true
+                },
+                "customClass": "row--inset"
+            },
+            "cells": [
+                {
+                    "uuid": "2d034492-3013-4a2d-a448-f06de62d0be5",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 3
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "customClass": {
+                                                "value": "block--motif-top"
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "What are you waiting for? Let's do this!",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyButtonRow",
+                                        "editable": {
+                                            "align": {
+                                                "value": "center"
+                                            },
+                                            "1label": {
+                                                "value": "Sign up now"
+                                            },
+                                            "1theme": {
+                                                "value": "cta"
+                                            },
+                                            "1href": {
+                                                "value": "/"
+                                            },
+                                            "1extraClass": {
+                                                "value": ""
+                                            },
+                                            "2label": {
+                                                "value": ""
+                                            },
+                                            "2theme": {
+                                                "value": "primary"
+                                            },
+                                            "2href": {
+                                                "value": "/"
+                                            },
+                                            "2extraClass": {
+                                                "value": ""
+                                            },
+                                            "3label": {
+                                                "value": ""
+                                            },
+                                            "3theme": {
+                                                "value": "primary"
+                                            },
+                                            "3href": {
+                                                "value": "/"
+                                            },
+                                            "3extraClass": {
+                                                "value": ""
+                                            },
+                                            "topMargin": {
+                                                "value": 20
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": null,
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": false,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

@@ -1,0 +1,30 @@
+// Get value from within map
+// ---------------
+@function get($value, $obj) {
+	@return if(map-has-key($obj, $value), map-get($obj, $value), unset);
+}
+
+@function map-exists($obj) {
+	@return length($obj) > 0;
+}
+
+@function border-radius($value: 'default', $fallback: '0px') {
+	@if global-variable-exists(hasRoundedCorners) and $hasRoundedCorners {
+		@if map-exists($borderRadius) {
+			@return unquote(get($value, $borderRadius));
+		}
+	} @else if $fallback {
+		@return $fallback;
+	}
+}
+
+@function font-size($value: 'default') {
+	@if map-exists($fontSizes) {
+		@return unquote('#{get($value, $fontSizes)}');
+	}
+}
+@function box-shadow($value: 'default', $color: '') {
+	@if map-exists($boxShadow) {
+		@return unquote('#{get($value, $boxShadow)} #{$color}');
+	}
+}

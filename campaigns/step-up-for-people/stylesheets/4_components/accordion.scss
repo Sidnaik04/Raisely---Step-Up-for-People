@@ -1,0 +1,6 @@
+.client-accordion {
+	&__item {
+		border-width: get-theme-border-width();
+		@include border-radius;
+	}
+}

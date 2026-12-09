@@ -1,0 +1,72 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading"
+        },
+        {
+            "id": "intro",
+            "type": "textarea",
+            "label": "Intro text"
+        },
+        {
+            "id": "c1Label",
+            "type": "text",
+            "label": "Challenge 1 label"
+        },
+        {
+            "id": "c1Title",
+            "type": "text",
+            "label": "Challenge 1 title"
+        },
+        {
+            "id": "c1Text",
+            "type": "textarea",
+            "label": "Challenge 1 text"
+        },
+        {
+            "id": "c2Label",
+            "type": "text",
+            "label": "Challenge 2 label"
+        },
+        {
+            "id": "c2Title",
+            "type": "text",
+            "label": "Challenge 2 title"
+        },
+        {
+            "id": "c2Text",
+            "type": "textarea",
+            "label": "Challenge 2 text"
+        },
+        {
+            "id": "c3Label",
+            "type": "text",
+            "label": "Challenge 3 label"
+        },
+        {
+            "id": "c3Title",
+            "type": "text",
+            "label": "Challenge 3 title"
+        },
+        {
+            "id": "c3Text",
+            "type": "textarea",
+            "label": "Challenge 3 text"
+        },
+        {
+            "id": "ctaLabel",
+            "type": "text",
+            "label": "CTA label",
+            "default": "Register Now"
+        },
+        {
+            "id": "ctaUrl",
+            "type": "text",
+            "label": "CTA URL",
+            "default": "/signup"
+        }
+    ],
+    "uuid": "02720980-bb03-11f1-a1c6-63bd34a031cf"
+}

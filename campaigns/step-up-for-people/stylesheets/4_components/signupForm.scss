@@ -1,0 +1,49 @@
+.signup-form {
+	@include border-radius;
+
+	@if global-variable-exists(hasBoxShadow) and $hasBoxShadow {
+		border-width: 0;
+		@include box-shadow('far');
+	} @else {
+		border-width: get-theme-border-width();
+		border-color: currentColor;
+	}
+
+	&__body {
+		background: $formBackground;
+		padding: 2rem;
+
+		@include respond-to('mobile', true) {
+			padding: 1.5rem;
+		}
+	}
+
+	&__navigation {
+		padding-bottom: 0;
+
+		.button--primary {
+			width: 100%;
+		}
+	}
+
+	// when joining team
+	&__team-preview {
+		position: sticky;
+		top: -0.5rem;
+		z-index: 3;
+
+		margin: -2rem -2rem 0;
+
+		@include respond-to('mobile', true) {
+			margin: -1.5rem -1.5rem 0;
+		}
+
+		&:first-child .profile-select__cancel {
+			display: none;
+		}
+	}
+
+	.field-wrapper--exerciseGoal {
+		display: none;
+	}
+}

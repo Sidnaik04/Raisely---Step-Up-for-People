@@ -1,0 +1,257 @@
+{
+    "uuid": "e8411174-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/account/payment-methods/:id",
+    "title": "Update Payment Details • {{campaign.name}}",
+    "internalTitle": "My Account | Update Card",
+    "name": "accountPaymentMethods",
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "d0089a6d-d282-4d25-9083-ea7654876332",
+            "data": {
+                "spacing": {
+                    "gutter": 20,
+                    "vertical": 30,
+                    "gutterTablet": 15,
+                    "gutterMobile": 12.5,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    }
+                },
+                "customClass": "row--inset",
+                "hideOnMobile": true
+            },
+            "cells": [
+                {
+                    "uuid": "e97676f2-920a-4eaa-a0c2-2fa5812d6679",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 140
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Update your payment details",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "db88b8e8-6000-4ecf-84d6-74ac35f06f4d",
+            "data": {
+                "spacing": {
+                    "gutter": 20,
+                    "vertical": 30,
+                    "gutterTablet": 15,
+                    "gutterMobile": 12.5,
+                    "verticalMobile": 0
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0,
+                    "responsive": {
+                        "desktop": {
+                            "url": null
+                        }
+                    }
+                },
+                "customClass": "",
+                "hideOnDesktop": true,
+                "hideOnTablet": true
+            },
+            "cells": [
+                {
+                    "uuid": "7311edac-f7e3-4a67-a167-d6e880661c2d",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 8,
+                                "offset": 2
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": 140
+                                            },
+                                            "topMarginMobile": {
+                                                "value": 40
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Update your payment details",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "79c6f4fc-aed9-4fbe-a8f1-849293469528",
+            "data": {
+                "spacing": {
+                    "gutter": 2,
+                    "vertical": 50,
+                    "verticalMobile": 25
+                },
+                "background": {
+                    "color": "",
+                    "url": "",
+                    "size": "",
+                    "position": ""
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "1c803780-c241-44f2-a350-d5c7a1672521",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 3
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyNewPaymentMethodForm",
+                                        "created": true,
+                                        "editable": {
+                                            "fields": [
+                                                {
+                                                    "active": true,
+                                                    "core": true,
+                                                    "id": "password1",
+                                                    "label": "New Password",
+                                                    "locked": false,
+                                                    "private": false,
+                                                    "required": true,
+                                                    "type": "password"
+                                                },
+                                                {
+                                                    "private": false,
+                                                    "compare": "password1",
+                                                    "active": true,
+                                                    "locked": false,
+                                                    "label": "Confirm Password",
+                                                    "type": "password",
+                                                    "id": "password2",
+                                                    "required": true,
+                                                    "core": true
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": "loggedIn",
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": true,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

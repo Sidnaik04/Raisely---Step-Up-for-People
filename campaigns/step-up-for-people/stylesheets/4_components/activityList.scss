@@ -1,0 +1,10 @@
+.activity-list {
+	&--with-icons &__list-item,
+	&__list-item {
+		padding: 0;
+	}
+
+	&__list-item {
+		background: unset;
+	}
+}

@@ -1,0 +1,16 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading",
+            "default": "Help keep sick kids and their families together"
+        },
+        {
+            "id": "text",
+            "type": "textarea",
+            "label": "Intro text"
+        }
+    ],
+    "uuid": "06aca5f0-bb03-11f1-9a88-cdfec9c1dad6"
+}

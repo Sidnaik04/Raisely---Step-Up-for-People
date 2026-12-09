@@ -1,0 +1,882 @@
+{
+    "uuid": "e8413886-f3b3-11f1-a9ab-e5a56b58333b",
+    "path": "/leaderboards",
+    "title": "Leaderboards • {{campaign.name}}",
+    "internalTitle": "Leaderboards",
+    "name": null,
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "7af22753-5618-4980-a785-34771aebca42",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 40,
+                    "verticalMobile": 50
+                },
+                "background": {
+                    "color": "#070b2c",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 60,
+                    "responsive": {
+                        "desktop": {
+                            "url": "{{campaign.config.theme.backgroundUrl}}"
+                        }
+                    },
+                    "fadeDirection": "custom",
+                    "fadeAngle": 220,
+                    "fadeDistance": 30
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "436f41cf-60de-47b4-903e-c8790928ec98",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 2
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "topMargin": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "left"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Leaderboards",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "top": 160,
+                            "topMobile": 160
+                        }
+                    }
+                },
+                {
+                    "uuid": "23b87d12-442d-4790-983c-66d999781085",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": []
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "d4b17752-0172-468d-ad27-09f57a81b661",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 70,
+                    "verticalMobile": 30,
+                    "gutterMobile": 10
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "704282de-f374-4f11-be42-d11616d77354",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 12,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 1
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": null
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": " ",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "inline",
+                                            "type": "dynamic-field",
+                                            "data": {
+                                                "value": "{{money campaign.total currency=campaign.currency hideCents=true}}",
+                                                "fieldPath": "campaign.total",
+                                                "title": "Campaign Total",
+                                                "example": 2625
+                                            },
+                                            "nodes": [
+                                                {
+                                                    "object": "text",
+                                                    "leaves": [
+                                                        {
+                                                            "object": "leaf",
+                                                            "text": "",
+                                                            "marks": []
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 5
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": 35
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "raised so far",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "uuid": "ded86123-3be9-4653-b17f-c74f299ff7f6",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": "primary-darker"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": 20
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Individuals",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyProfileSearch",
+                                        "editable": {
+                                            "searchLabel": {
+                                                "value": "Search individuals"
+                                            },
+                                            "type": {
+                                                "value": "INDIVIDUAL"
+                                            },
+                                            "limit": {
+                                                "value": "5"
+                                            },
+                                            "sort": {
+                                                "value": "total"
+                                            },
+                                            "order": {
+                                                "value": "desc"
+                                            },
+                                            "filter": {
+                                                "value": []
+                                            },
+                                            "rank": {
+                                                "value": true
+                                            },
+                                            "hideInitialResults": {
+                                                "value": false
+                                            },
+                                            "padding": {
+                                                "value": {
+                                                    "top": 20,
+                                                    "bottom": 20,
+                                                    "left": 20,
+                                                    "right": 20
+                                                }
+                                            },
+                                            "bgColor": {
+                                                "value": "primary-superLight"
+                                            },
+                                            "displaySource": {
+                                                "value": "total"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "bottomMobile": 30
+                        }
+                    }
+                },
+                {
+                    "uuid": "6ff02465-1ba5-4732-a5dc-6c2af8586178",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": "primary-darker"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": 20
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Teams",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyProfileSearch",
+                                        "editable": {
+                                            "searchLabel": {
+                                                "value": "Search teams"
+                                            },
+                                            "type": {
+                                                "value": "GROUP"
+                                            },
+                                            "limit": {
+                                                "value": "5"
+                                            },
+                                            "sort": {
+                                                "value": "total"
+                                            },
+                                            "order": {
+                                                "value": "desc"
+                                            },
+                                            "filter": {
+                                                "value": []
+                                            },
+                                            "rank": {
+                                                "value": true
+                                            },
+                                            "hideInitialResults": {
+                                                "value": false
+                                            },
+                                            "padding": {
+                                                "value": {
+                                                    "top": 20,
+                                                    "bottom": 20,
+                                                    "left": 20,
+                                                    "right": 20
+                                                }
+                                            },
+                                            "bgColor": {
+                                                "value": "primary-superLight"
+                                            },
+                                            "displaySource": {
+                                                "value": "total"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "uuid": "9b3f3449-e0e8-48c1-b1f0-655b7a803844",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 12,
+                                "offset": 0
+                            },
+                            "nodes": []
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "f7acdc72-946f-4f32-9ff9-a5640a1fcbf7",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 70,
+                    "verticalMobile": 30,
+                    "gutterMobile": 10
+                },
+                "background": {
+                    "color": "primary-superLight",
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "a741bf11-44de-4579-81ac-173205bc397a",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 12,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 1
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": null
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "inline",
+                                            "type": "dynamic-field",
+                                            "data": {
+                                                "value": "{{formatActivity campaign.profile.activityTotal unit=campaign.config.activity.unit precision=0}}",
+                                                "fieldPath": "campaign.profile.activityTotal",
+                                                "title": "Campaign Profile Activity total",
+                                                "example": 2625
+                                            },
+                                            "nodes": [
+                                                {
+                                                    "object": "text",
+                                                    "leaves": [
+                                                        {
+                                                            "object": "leaf",
+                                                            "text": "",
+                                                            "marks": []
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 5
+                                            },
+                                            "color": {
+                                                "value": null
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": 35
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "completed so far",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "uuid": "de55b5ed-a131-43d5-b044-90c804fd8071",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": "primary-darker"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": 20
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Individuals",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyProfileSearch",
+                                        "editable": {
+                                            "searchLabel": {
+                                                "value": "Search individuals"
+                                            },
+                                            "type": {
+                                                "value": "INDIVIDUAL"
+                                            },
+                                            "limit": {
+                                                "value": "5"
+                                            },
+                                            "sort": {
+                                                "value": "exerciseTotal.activityTotal"
+                                            },
+                                            "order": {
+                                                "value": "desc"
+                                            },
+                                            "filter": {
+                                                "value": []
+                                            },
+                                            "rank": {
+                                                "value": true
+                                            },
+                                            "hideInitialResults": {
+                                                "value": false
+                                            },
+                                            "padding": {
+                                                "value": {
+                                                    "top": 20,
+                                                    "bottom": 20,
+                                                    "left": 20,
+                                                    "right": 20
+                                                }
+                                            },
+                                            "bgColor": {
+                                                "value": "#ffffff"
+                                            },
+                                            "displaySource": {
+                                                "value": "activityTotal"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "bottomMobile": 30
+                        }
+                    }
+                },
+                {
+                    "uuid": "ce26d7e6-7aa2-41d4-960b-3a474a9835fd",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 4
+                                            },
+                                            "color": {
+                                                "value": "primary-darker"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            },
+                                            "bottomMargin": {
+                                                "value": 20
+                                            },
+                                            "bottomMarginMobile": {
+                                                "value": 20
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Teams",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "customComponent": "RaiselyProfileSearch",
+                                        "editable": {
+                                            "searchLabel": {
+                                                "value": "Search teams"
+                                            },
+                                            "type": {
+                                                "value": "GROUP"
+                                            },
+                                            "limit": {
+                                                "value": "5"
+                                            },
+                                            "sort": {
+                                                "value": "exerciseTotal.activityTotal"
+                                            },
+                                            "order": {
+                                                "value": "desc"
+                                            },
+                                            "filter": {
+                                                "value": []
+                                            },
+                                            "rank": {
+                                                "value": true
+                                            },
+                                            "hideInitialResults": {
+                                                "value": false
+                                            },
+                                            "padding": {
+                                                "value": {
+                                                    "top": 20,
+                                                    "bottom": 20,
+                                                    "left": 20,
+                                                    "right": 20
+                                                }
+                                            },
+                                            "bgColor": {
+                                                "value": "#ffffff"
+                                            },
+                                            "displaySource": {
+                                                "value": "activityTotal"
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "uuid": "5085f402-47b7-4698-b952-5bfd284eca83",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 12,
+                                "offset": 0
+                            },
+                            "nodes": []
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": null,
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": false,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

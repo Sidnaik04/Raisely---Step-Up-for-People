@@ -1,0 +1,290 @@
+.page-navigation {
+	&__link {
+		&--dropdown,
+		&--normal {
+			$gutter: if(
+				global-variable-exists(hasMotif) and $hasMotif,
+				1.25rem,
+				0.75rem
+			);
+			$min: if(
+				global-variable-exists(hasMotif) and $hasMotif,
+				2vw,
+				1.666vw
+			);
+
+			margin-right: $gutter;
+
+			@include supports-min-max {
+				margin-right: min($min, $gutter);
+			}
+
+			@if global-variable-exists(hasMotif) and $hasMotif {
+				// reduce spacing if next to a button
+				+ .button {
+					margin-left: -#{$gutter/2};
+
+					@include supports-min-max {
+						margin-left: min(-#{$min/2}, -#{$gutter/2});
+					}
+				}
+			}
+
+			@include respond-to('mobile') {
+				margin-right: unset;
+			}
+
+			position: relative;
+			@include font-size('small');
+
+			@include motif {
+				position: absolute;
+				top: calc(50% - 0.5em);
+
+				// position in between
+				right: calc(100% + #{$gutter / 2} - 0.5em);
+				@include supports-min-max {
+					right: calc(100% + calc(min($min, #{$gutter}) / 2) - 0.5em);
+				}
+			}
+
+			@include respond-to('tablet') {
+				@include remove-motif;
+			}
+
+			&:first-child:before {
+				content: none;
+			}
+
+			// underline
+			&:after {
+				content: '';
+				height: get-theme-border-width();
+				width: 1.5em;
+
+				position: absolute;
+				bottom: 0;
+				left: calc(50% - 0.75em);
+
+				border-radius: get-theme-border-width() / 2;
+				background: $primaryColor;
+
+				opacity: 0;
+				transform: scale3d(0.5, 1, 1);
+				transition: opacity 0.4s $easeOut, transform 0.4s $easeOut;
+			}
+
+			&:hover,
+			&:focus {
+				// underline
+				&:after {
+					opacity: 1;
+					transform: none;
+				}
+			}
+
+			&.page-navigation__link--is-active:after {
+				transition: none;
+				opacity: 1;
+				transform: none;
+			}
+		}
+
+		&.button {
+			@include button-size('small');
+
+			@include respond-to('mobile') {
+				max-width: 250px;
+				margin-left: auto;
+				margin-right: auto;
+			}
+		}
+	}
+}
+
+.header {
+	@include respond(
+		$padding: (
+			20px,
+			null,
+			15px,
+		),
+		$padding-right: (
+			null,
+			0px,
+			0px,
+		)
+	);
+
+	&__menu--mobile {
+		width: 2.5em;
+		height: 2em;
+
+		@include respond(
+			$font-size: (
+				1.5em,
+				null,
+				1.25em,
+			)
+		);
+
+		.page-navigation {
+			padding: 10vw;
+
+			&__link,
+			&__link.button {
+				font-size: 1.15rem;
+			}
+		}
+	}
+
+	&__menu__button {
+		@include box-shadow('far');
+		font-size: inherit;
+		width: inherit;
+		height: inherit;
+
+		&,
+		&:focus {
+			background: white;
+			border-color: transparent;
+			color: accessible-color($btnPrimaryBgColor);
+		}
+
+		border-top-right-radius: 0;
+		border-bottom-right-radius: 0;
+
+		&,
+		&--open.button {
+			position: fixed;
+			top: 1rem;
+			right: 0;
+		}
+
+		&--open,
+		&--open:focus {
+			background: $btnPrimaryBgColor;
+			color: accessible-color($btnPrimaryBgColor, $btnPrimaryBgColor, 10);
+		}
+
+		span {
+			$spanHeight: 2px;
+			height: $spanHeight;
+			border-radius: $spanHeight;
+			top: calc(50% - #{$spanHeight / 2});
+		}
+
+		&:before {
+			content: none;
+		}
+	}
+
+	.page--is-editor &--theme-transparent {
+		position: relative;
+	}
+
+	// gradient backdrop
+	// &__body-backdrop {
+	// 	@if global-variable-exists(hasRowInset) and $hasRowInset {
+	// 		// left: $rowInsetGutter;
+	// 		// right: $rowInsetGutter;
+	// 	}
+	// }
+
+	&__social {
+		&--desktop {
+			align-self: center;
+			margin-left: 0.75rem;
+
+			.share {
+				&-button--icon {
+					font-size: 0.66rem;
+					padding: 0.33rem;
+					min-width: 3.5em;
+					min-height: 3.5em;
+				}
+			}
+		}
+	}
+
+	&__amount {
+		@include respond(
+			$margin-right: (
+				null,
+				15px,
+				12px,
+			)
+		);
+	}
+}
+
+@mixin seamless-header() {
+	@if global-variable-exists(hasSeamlessGradient) and $hasSeamlessGradient {
+		background: $backgroundGradient;
+	}
+
+	.header {
+		&.header--theme-transparent {
+			color: inherit;
+
+			.logo,
+			.dropdown__tab,
+			.page-navigation__link--normal,
+			.page-navigation__link--normal:hover,
+			.page-navigation__link--normal:visited {
+				color: inherit;
+			}
+
+			@for $i from 1 through length($btnThemes) {
+				// ensure outlined buttons in navigation are visible
+				@if button-is-outlined($i) {
+					.page-navigation__link--button-#{nth($btnThemes, $i)} {
+						&:not(:hover):not(:focus) {
+							color: nth($btnColors, $i);
+						}
+					}
+				}
+			}
+		}
+
+		&__body-backdrop {
+			background: none;
+		}
+	}
+}
+
+$backgroundGradient: linear-gradient(
+		to bottom,
+		rgba(set-color-lightness($secondaryColor, 96), 1),
+		rgba(set-color-lightness($secondaryColor, 96), 0)
+	)
+	no-repeat top / 100% 40vh;
+
+// Ensure certain pages have seamless headers (transparent header with no gradient)
+@if global-variable-exists(pagesSeamlessHeader) and $pagesSeamlessHeader {
+	@each $page in $pagesSeamlessHeader {
+		.page--#{str-replace($page, ('-tb', '-mb'))} {
+			@if str-index(#{$page}, 'tb') {
+				@include respond-to('tablet') {
+					@include seamless-header;
+				}
+			} @else if str-index(#{$page}, 'mb') {
+				@include respond-to('mobile') {
+					@include seamless-header;
+				}
+			} @else {
+				@include seamless-header;
+			}
+		}
+	}
+}
+
+// Ensure certain pages don't have fixed mobile hamburger menu
+@if global-variable-exists(pagesMbNavNotFixed) and $pagesMbNavNotFixed {
+	@each $page in $pagesMbNavNotFixed {
+		.page--#{$page} .header__menu__button {
+			position: relative;
+			top: unset;
+		}
+	}
+}

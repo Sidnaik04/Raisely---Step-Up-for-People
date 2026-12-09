@@ -1,0 +1,98 @@
+// ---------------------- //
+// STYLE VARIABLES
+// ---------------------- //
+
+// GLASSY EFFECT //
+$isGlassy: true; // add glass-like translucent effect to various elements
+
+// BORDERS //
+$hasRoundedCorners: true; // apply rounded borders to various elements
+$borderWidth: 2px; // used across numerous elements inc. buttons, form fields etc.
+
+// BOX SHADOW //
+$hasBoxShadow: true; // add shadows to various elements
+
+// ICONS //
+$hasCircularIcons: true; // add circle around icons
+
+// TYPOGRAPHY //
+$numberFontFamily: $heading1FontFamily; // font to be used when displaying numbers in elements like the donation form, donation tiles etc.
+
+// ---------------------- //
+// ELEMENTS
+// ---------------------- //
+
+// BUTTONS //
+
+// PROGRESS BAR //
+$progressBarColor: accessible-color(
+	$primaryColor,
+	$threshold: 3
+); // background color used for % progress bar
+$progressBarRounded: true; // determine whether to round progress bar
+
+// PROFILE IMAGE //
+$profileImageShape: default; // shape of Profile Image - default, circle, octagon, bevel, nonagon, rabbet
+@include generate-rank-badges; // generate rank badges used in Profile Tiles
+
+// MOBILE NAVIGATION //
+$pagesMbNavNotFixed: error, account, signup, login; // pages where a the mobile menu should not be fixed
+
+// DONATION FORM //
+@include donation-form-amounts-theme($outline: true);
+
+// FORMS //
+.donation-form {
+	@include form-header-theme(primary, tabbed, primary-darker);
+	@include form-nav-theme(
+		secondary,
+		$background: white,
+		$gutter: 25px // space under buttons
+	);
+}
+
+.signup-form {
+	@include form-header-theme(primary, minimal, primary-darker);
+	@include form-nav-theme(
+		secondary,
+		$full: false,
+		$background: white,
+		$gutter: 25px // space under buttons
+	);
+}
+
+// COMPONENT THEMES //
+@include badges-theme(secondary);
+@include profile-helper-theme(secondary);
+@include resource-list-theme(secondary);
+
+// ---------------------- //
+// MISC
+// ---------------------- //
+
+// Hide sponsor Row on some pages
+.page--dashboard,
+.page--login,
+[class*='page--account'] {
+	.row--sponsors {
+		display: none;
+	}
+}
+
+// Hide footer row on some mobile pages
+@include respond-to('mobile') {
+	[class*='page--account'] {
+		.row__layout--footer {
+			display: none;
+		}
+	}
+}
+
+// ---------------------- //
+// ✨ YOUR CUSTOM STYLES
+// ---------------------- //
+
+// 📖  Check out our documentation for more information on
+// how you can style you campaign: https://developers.raisely.com/docs/styling-introduction
+
+// Add your own custom css below to get things looking just how you want

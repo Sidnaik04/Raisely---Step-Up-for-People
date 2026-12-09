@@ -1,0 +1,27 @@
+.profile-controls {
+	&__donate {
+		@if button-is-outlined(primary) {
+			@include button-theme(primary, $outline: false, $override: true);
+		}
+
+		@include respond-to('mobile', true) {
+			@include button-width('full');
+		}
+	}
+
+	@include respond-to('mobile') {
+		.page--logged-out &__donate,
+		.page--logged-out &__share {
+			display: none;
+		}
+	}
+
+	@include respond-to('mobile', true) {
+		display: flex;
+		flex-wrap: wrap;
+
+		.button {
+			flex-grow: 1;
+		}
+	}
+}

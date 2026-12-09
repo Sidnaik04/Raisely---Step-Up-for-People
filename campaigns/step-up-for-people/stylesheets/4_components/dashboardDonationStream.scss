@@ -1,0 +1,19 @@
+.dashboard-donation-stream {
+	border-width: get-theme-border-width();
+	border-color: $primarySuperLight;
+	@include border-radius;
+
+	&__empty {
+		border-bottom-right-radius: inherit;
+		border-bottom-left-radius: inherit;
+	}
+
+	&__header {
+		background: $primarySuperLight;
+		border-radius: 0;
+
+		.icon {
+			color: accessible-color($primaryColor, $primarySuperLight);
+		}
+	}
+}

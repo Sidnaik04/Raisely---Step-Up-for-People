@@ -1,0 +1,52 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading",
+            "default": "My Impact"
+        },
+        {
+            "id": "introLine",
+            "type": "text",
+            "label": "Intro line",
+            "default": "So far you've sponsored"
+        },
+        {
+            "id": "teamIntroLine",
+            "type": "text",
+            "label": "Team intro line",
+            "default": "So far your team has sponsored"
+        },
+        {
+            "id": "outroLine",
+            "type": "text",
+            "label": "Outro line",
+            "default": "for families with sick kids."
+        },
+        {
+            "id": "nightCost",
+            "type": "text",
+            "label": "Dollars per night sponsored",
+            "default": "190"
+        },
+        {
+            "id": "individualTabLabel",
+            "type": "text",
+            "label": "Individual tab label",
+            "default": "Myself"
+        },
+        {
+            "id": "teamTabLabel",
+            "type": "text",
+            "label": "Team tab label",
+            "default": "My Team"
+        },
+        {
+            "id": "fallbackPhotoUrl",
+            "type": "text",
+            "label": "Fallback photo URL (optional)"
+        }
+    ],
+    "uuid": "c0c461c0-c0c2-11f1-a652-bd98a6f2de71"
+}

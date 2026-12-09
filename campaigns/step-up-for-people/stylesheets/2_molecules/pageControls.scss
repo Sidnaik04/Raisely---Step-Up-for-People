@@ -1,0 +1,61 @@
+.paginated-items {
+	display: flex;
+	flex-wrap: wrap;
+
+	> * {
+		width: 100%;
+	}
+}
+
+.page-controls {
+	position: relative;
+
+	width: auto;
+	margin-left: auto;
+
+	padding: 0.25em;
+
+	border: get-theme-border-width() solid rgba($primaryColor, 0.25);
+	@include border-radius;
+
+	.button {
+		margin-right: 0;
+		padding: 0.1em;
+		border: 0;
+
+		&[disabled] {
+			opacity: 0.33;
+		}
+
+		&:before {
+			content: none;
+		}
+	}
+
+	// has column background/padding or has block-box class
+	@supports (content: var(--variable)) {
+		.block--has-padding .paginated-items:last-child & {
+			border-right: 0;
+			border-bottom: 0;
+			border-top-right-radius: 0;
+			border-bottom-right-radius: 0;
+			border-bottom-left-radius: 0;
+			margin-right: calc(var(--pad-r) * -1);
+			margin-bottom: calc(var(--pad-b) * -1);
+		}
+	}
+
+	@for $i from 1 through length($campaignShades) {
+		$shade: nth($campaignShades, $i);
+
+		@include has-shade($shade, 'background', $levels: (col, block)) {
+			border-color: rgba(
+				accessibleColor(
+					nth($campaignColors, $i),
+					nth($campaignColors, $i)
+				),
+				0.25
+			);
+		}
+	}
+}

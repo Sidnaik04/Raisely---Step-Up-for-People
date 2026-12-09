@@ -1,0 +1,17 @@
+.profile-image {
+	&__photo {
+		// Different profile image shapes
+		@if global-variable-exists(profileImageShape) and $profileImageShape {
+			@include create-shape($profileImageShape);
+
+			@if $profileImageShape == 'default' {
+				@include border-radius;
+			}
+		} @else if
+			global-variable-exists(hasRoundedCorners) and
+			$hasRoundedCorners
+		{
+			@include border-radius;
+		}
+	}
+}

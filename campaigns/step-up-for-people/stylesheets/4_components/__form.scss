@@ -1,0 +1,7 @@
+.signup-form,
+.donation-form {
+	&__header__title,
+	&__title {
+		@include h4;
+	}
+}

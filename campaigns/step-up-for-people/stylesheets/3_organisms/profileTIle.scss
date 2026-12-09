@@ -1,0 +1,43 @@
+.profile-tile {
+	display: flex;
+	align-items: center;
+	min-height: auto;
+
+	.profile-image {
+		position: relative;
+		height: auto;
+
+		font-size: 75px;
+		width: 1em;
+		height: 1em;
+		min-height: auto;
+	}
+
+	&__content {
+		padding: 0;
+		padding-left: 1em;
+		flex-grow: 1;
+	}
+
+	&__name {
+		@include p;
+		font-weight: 900;
+	}
+
+	&__total {
+		font-size: 1em;
+		font-weight: 900;
+		font-family: $numberFontFamily;
+		font-style: italic;
+		align-self: baseline;
+		letter-spacing: 0.075em;
+
+		@include has-shade('is-dark', 'background') {
+			color: accessible-color($primaryColor, black);
+		}
+
+		@include has-shade('is-light', 'background') {
+			color: accessible-color($primaryColor);
+		}
+	}
+}

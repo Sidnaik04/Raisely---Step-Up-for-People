@@ -1,0 +1,97 @@
+.profile-select {
+	&__cancel {
+		@include button-size('small');
+		margin-left: 1em;
+
+		@include respond-to('smallMobile', true) {
+			width: 100%;
+			margin-left: 0;
+		}
+	}
+
+	&__list-container {
+		background-color: $primarySuperLight;
+		padding: 0.5rem;
+
+		.profile-tile {
+			background: transparent;
+
+			.progress-bar__progress {
+				background: white;
+			}
+		}
+	}
+
+	&__list-item {
+		padding: 0.4em;
+		@include border-radius('small');
+		border: 2px solid transparent;
+		transition: border-color 0.3s $easeOut;
+		margin-bottom: -2px;
+
+		&,
+		&:hover,
+		&:focus {
+			box-shadow: none;
+		}
+
+		&:hover,
+		&:focus {
+			border-color: accessible-color($primaryColor);
+		}
+	}
+
+	&__list-container,
+	&__selected {
+		.profile-tile {
+			background: transparent;
+			text-align: left;
+			flex-grow: 1;
+			padding: 0;
+
+			.profile-image {
+				font-size: 60px;
+
+				&__photo {
+					box-shadow: none;
+				}
+			}
+		}
+	}
+
+	&__selected {
+		text-align: center;
+		background: $primarySuperLight;
+		@include border-radius;
+
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+
+		margin-bottom: 1rem;
+		padding: 1.5rem;
+
+		@include respond-to('smallMobile', true) {
+			padding: 1rem;
+		}
+
+		h5 {
+			@include h6;
+			margin-bottom: 0.5em;
+		}
+
+		.signup-form__team-preview & {
+			border-radius: 0;
+			margin-bottom: 1rem;
+			padding: 1.5rem 1.5rem 1rem;
+
+			h5 {
+				margin-bottom: 0.25em;
+			}
+
+			@include respond-to('mobile', true) {
+				padding: 1rem;
+			}
+		}
+	}
+}
