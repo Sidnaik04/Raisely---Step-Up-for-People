@@ -1,13 +1,30 @@
 (RaiselyComponents, React) => {
   const { css } = RaiselyComponents;
+  const { Button } = RaiselyComponents.Atoms;
 
   const CARD_COLOR = "#ffd99d";
   const TEXT_DARK = "#070b2c";
 
+  // Turns a currency code (e.g. "AUD") into its symbol (e.g. "$")
+  const getCurrencySymbol = (currency) => {
+    try {
+      const part = new Intl.NumberFormat("en-AU", {
+        style: "currency",
+        currency: currency || "AUD",
+      })
+        .formatToParts(0)
+        .find((p) => p.type === "currency");
+      return part ? part.value : "$";
+    } catch (e) {
+      return "$";
+    }
+  };
+
   const config = {
     heading: "How much will you raise?",
     subheading: "Choose a fundraising goal that you feel comfortable with",
-    currencySymbol: "$",
+    signupUrl: "/signup",
+    ctaLabel: "Take the Challenge",
     goals: [
       {
         amount: 35,
@@ -68,10 +85,24 @@
       display: flex;
       flex-direction: column;
       align-items: center;
+      text-decoration: none;
+      cursor: pointer;
       box-shadow: 0 4px 14px rgba(7, 11, 44, 0.08);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
 
-      &:hover {
+      /* keep the dark text colour even though the card is a link */
+      &,
+      &:hover,
+      &:focus-visible,
+      & * {
+        color: ${TEXT_DARK};
+      }
+
+      &:hover,
+      &:focus-visible {
+        text-decoration: none;
         transform: translateY(-4px);
         box-shadow: 0 10px 24px rgba(7, 11, 44, 0.14);
       }
@@ -104,9 +135,23 @@
       margin: 0;
       line-height: 1.5;
     `,
+    cta: css`
+      margin-top: 45px;
+
+      @media (max-width: 1024px) {
+        margin-top: 40px;
+      }
+
+      @media (max-width: 767px) {
+        margin-top: 20px;
+      }
+    `,
   };
 
-  return (props) => {
+  return () => {
+    const { campaign } = useRaisely();
+    const currencySymbol = getCurrencySymbol(campaign && campaign.currency);
+
     return (
       <div className={styles.wrapper}>
         <h3 className={styles.heading}>{config.heading}</h3>
@@ -114,15 +159,25 @@
 
         <div className={styles.grid}>
           {config.goals.map((goal) => (
-            <div key={goal.amount} className={styles.card}>
+            <a
+              key={goal.amount}
+              href={config.signupUrl}
+              className={styles.card}
+            >
               <p className={styles.amount}>
-                <span className={styles.symbol}>{config.currencySymbol}</span>
+                <span className={styles.symbol}>{currencySymbol}</span>
                 {goal.amount}
               </p>
               <h4 className={styles.title}>{goal.title}</h4>
               <p className={styles.text}>{goal.text}</p>
-            </div>
+            </a>
           ))}
+        </div>
+
+        <div className={styles.cta}>
+          <Button theme="cta" href={config.signupUrl}>
+            {config.ctaLabel}
+          </Button>
         </div>
       </div>
     );
