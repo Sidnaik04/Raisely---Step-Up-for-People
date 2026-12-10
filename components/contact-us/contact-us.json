@@ -1,0 +1,127 @@
+{
+    "fields": [
+        {
+            "id": "eyebrow",
+            "type": "text",
+            "label": "Eyebrow",
+            "default": "Contact us"
+        },
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading",
+            "default": "We’d love to hear from you"
+        },
+        {
+            "id": "intro",
+            "type": "textarea",
+            "label": "Intro text"
+        },
+        {
+            "id": "email",
+            "type": "text",
+            "label": "Contact email"
+        },
+        {
+            "id": "phone",
+            "type": "text",
+            "label": "Contact phone"
+        },
+        {
+            "id": "address",
+            "type": "text",
+            "label": "Address (use a comma to break lines)"
+        },
+        {
+            "id": "mapUrl",
+            "type": "text",
+            "label": "Map / directions link"
+        },
+        {
+            "id": "hoursNote",
+            "type": "text",
+            "label": "Opening hours note (shown under the Open/Closed badge)"
+        },
+        {
+            "id": "formTitle",
+            "type": "text",
+            "label": "Form title"
+        },
+        {
+            "id": "formIntro",
+            "type": "textarea",
+            "label": "Form intro"
+        },
+        {
+            "id": "successTitle",
+            "type": "text",
+            "label": "Success title"
+        },
+        {
+            "id": "successText",
+            "type": "textarea",
+            "label": "Success text"
+        },
+        {
+            "id": "facebookUrl",
+            "type": "text",
+            "label": "Facebook URL"
+        },
+        {
+            "id": "instagramUrl",
+            "type": "text",
+            "label": "Instagram URL"
+        },
+        {
+            "id": "linkedinUrl",
+            "type": "text",
+            "label": "LinkedIn URL"
+        },
+        {
+            "id": "faqHeading",
+            "type": "text",
+            "label": "FAQ heading"
+        },
+        {
+            "id": "faq1Q",
+            "type": "text",
+            "label": "FAQ 1 question"
+        },
+        {
+            "id": "faq1A",
+            "type": "textarea",
+            "label": "FAQ 1 answer"
+        },
+        {
+            "id": "faq2Q",
+            "type": "text",
+            "label": "FAQ 2 question"
+        },
+        {
+            "id": "faq2A",
+            "type": "textarea",
+            "label": "FAQ 2 answer"
+        },
+        {
+            "id": "faq3Q",
+            "type": "text",
+            "label": "FAQ 3 question"
+        },
+        {
+            "id": "faq3A",
+            "type": "textarea",
+            "label": "FAQ 3 answer"
+        },
+        {
+            "id": "faq4Q",
+            "type": "text",
+            "label": "FAQ 4 question"
+        },
+        {
+            "id": "faq4A",
+            "type": "textarea",
+            "label": "FAQ 4 answer"
+        }
+    ],
+    "uuid": "7d7b1bc0-f47f-11f1-87c3-39f821b49d35"
+}

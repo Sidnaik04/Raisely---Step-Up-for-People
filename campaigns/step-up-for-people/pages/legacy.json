@@ -1,0 +1,283 @@
+{
+    "uuid": "feaae580-f480-11f1-addf-e337be130378",
+    "path": "/yourt-shirt",
+    "title": "Your T-shirt",
+    "internalTitle": "Your T-shirt",
+    "name": "legacy",
+    "status": "PUBLISHED",
+    "body": [
+        {
+            "uuid": "7471314d-41b4-494f-93f7-88a05ac1e235",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 40
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0,
+                    "responsive": {
+                        "desktop": {
+                            "url": "https://raisely-images.imgix.net/step-up-for-people/uploads/lake-jpg-81a332.jpg"
+                        }
+                    },
+                    "fixed": false
+                },
+                "verticalHeight": 10
+            },
+            "cells": [
+                {
+                    "uuid": "0f3a0642-1898-4f7a-9034-8bba97893572",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 12,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "heading",
+                                    "data": {
+                                        "editable": {
+                                            "level": {
+                                                "value": 1
+                                            },
+                                            "color": {
+                                                "value": "#ffffff"
+                                            },
+                                            "anchor": {
+                                                "value": null
+                                            }
+                                        },
+                                        "align": "center"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "Your T-shirt",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    },
+                    "custom": {
+                        "spacing": {
+                            "bottom": 0,
+                            "sticky": false
+                        },
+                        "padding": 100
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "dc1b5da4-3966-4e07-b2b3-4a96d2249aca",
+            "data": {
+                "spacing": {
+                    "gutter": 30,
+                    "vertical": 28
+                },
+                "background": {
+                    "color": null,
+                    "textColor": null,
+                    "url": "",
+                    "size": "cover",
+                    "position": "center",
+                    "alpha": 0
+                }
+            },
+            "cells": [
+                {
+                    "uuid": "dada9e78-1d4e-45e2-8e49-0299164ccc15",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "paragraph",
+                                    "data": {},
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                {
+                                    "object": "block",
+                                    "type": "custom-component",
+                                    "data": {
+                                        "created": true,
+                                        "editable": [
+                                            {
+                                                "id": "heading",
+                                                "type": "text",
+                                                "label": "Heading",
+                                                "default": "Get your People's T-shirt!"
+                                            },
+                                            {
+                                                "id": "intro",
+                                                "type": "textarea",
+                                                "label": "Intro text",
+                                                "default": "We've got some amazing rewards up for grabs as you fundraise to support people in need in our community!"
+                                            },
+                                            {
+                                                "id": "rewardAmount",
+                                                "type": "text",
+                                                "label": "Reward amount (number only, e.g. 99)",
+                                                "default": "99"
+                                            },
+                                            {
+                                                "id": "rewardText",
+                                                "type": "textarea",
+                                                "label": "Reward text (bold) — {amount} is replaced with the reward amount",
+                                                "default": "Raise {amount} and we'll send you a FREE People's T-shirt and welcome pack, so you can step up in style!"
+                                            },
+                                            {
+                                                "id": "outro",
+                                                "type": "textarea",
+                                                "label": "Closing text",
+                                                "default": "Every dollar you raise helps provide vital support to those who need it most. So get fundraising, earn your rewards and step up with purpose!"
+                                            },
+                                            {
+                                                "id": "buttonLabel",
+                                                "type": "text",
+                                                "label": "Button label",
+                                                "default": "Take the Challenge"
+                                            },
+                                            {
+                                                "id": "buttonLink",
+                                                "type": "text",
+                                                "label": "Button link",
+                                                "default": "/signup"
+                                            }
+                                        ],
+                                        "customComponent": "sup-your-tshirt"
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "uuid": "d53cf45f-52be-4260-ac4c-928b39f3f38c",
+                    "type": "slate",
+                    "data": {
+                        "object": "value",
+                        "document": {
+                            "object": "document",
+                            "data": {
+                                "columns": 6,
+                                "offset": 0
+                            },
+                            "nodes": [
+                                {
+                                    "object": "block",
+                                    "type": "image",
+                                    "data": {
+                                        "editable": {
+                                            "align": {
+                                                "value": "center"
+                                            },
+                                            "src": {
+                                                "value": "https://raisely-images.imgix.net/step-up-for-people/uploads/gemini-generated-image-i-8-m-8-g-7-i-8-m-8-g-7-i-8-m-8-png-e43ad7.png"
+                                            },
+                                            "href": {
+                                                "value": ""
+                                            },
+                                            "alt": {
+                                                "value": ""
+                                            },
+                                            "width": {
+                                                "value": 351
+                                            },
+                                            "borderWidth": {
+                                                "value": {
+                                                    "top": 0,
+                                                    "bottom": 0,
+                                                    "left": 0,
+                                                    "right": 0
+                                                }
+                                            },
+                                            "padding": {
+                                                "value": {
+                                                    "top": 0,
+                                                    "bottom": 0,
+                                                    "left": 0,
+                                                    "right": 0
+                                                }
+                                            },
+                                            "topMargin": {
+                                                "value": 0
+                                            }
+                                        }
+                                    },
+                                    "nodes": [
+                                        {
+                                            "object": "text",
+                                            "leaves": [
+                                                {
+                                                    "object": "leaf",
+                                                    "text": "",
+                                                    "marks": []
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "provider": null,
+    "condition": null,
+    "image": null,
+    "metaDescription": null,
+    "socialTitle": null,
+    "socialDescription": null,
+    "protected": false,
+    "campaignUuid": "e82f5e30-f3b3-11f1-8e8e-df5f8126783e"
+}

@@ -1,46 +1,26 @@
 (RaiselyComponents, React) => {
   const { css } = RaiselyComponents;
-  const { Button } = RaiselyComponents.Atoms;
 
   const CARD_COLOR = "#ffd99d";
   const TEXT_DARK = "#070b2c";
 
-  // Turns a currency code (e.g. "AUD") into its symbol (e.g. "$")
-  const getCurrencySymbol = (currency) => {
-    try {
-      const part = new Intl.NumberFormat("en-AU", {
-        style: "currency",
-        currency: currency || "AUD",
-      })
-        .formatToParts(0)
-        .find((p) => p.type === "currency");
-      return part ? part.value : "$";
-    } catch (e) {
-      return "$";
-    }
-  };
-
   const config = {
     heading: "How much will you raise?",
     subheading: "Choose a fundraising goal that you feel comfortable with",
-    signupUrl: "/signup",
-    // Query parameter the signup form reads to preselect the fundraising goal
-    // (activity goal cards use "exerciseGoal"). Change here if it doesn't preselect.
-    goalParam: "goal",
-    ctaLabel: "Take the Challenge",
+    currencySymbol: "$",
     goals: [
       {
-        amount: 150,
+        amount: 35,
         title: "Getting Started",
-        text: "A great first goal. Ask friends and family to sponsor your challenge.",
+        text: "A great first step. Ask a few friends and family to sponsor your challenge.",
       },
       {
-        amount: 300,
+        amount: 45,
         title: "Stepping Up",
-        text: "Push further by sharing your page with colleagues and your wider network.",
+        text: "Push a little further and share your page with your wider network.",
       },
       {
-        amount: 500,
+        amount: 55,
         title: "Going the Distance",
         text: "Go all in and make an even bigger difference for people in need.",
       },
@@ -88,24 +68,10 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      text-decoration: none;
-      cursor: pointer;
       box-shadow: 0 4px 14px rgba(7, 11, 44, 0.08);
-      transition:
-        transform 0.2s ease,
-        box-shadow 0.2s ease;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
 
-      /* keep the dark text colour even though the card is a link */
-      &,
-      &:hover,
-      &:focus-visible,
-      & * {
-        color: ${TEXT_DARK};
-      }
-
-      &:hover,
-      &:focus-visible {
-        text-decoration: none;
+      &:hover {
         transform: translateY(-4px);
         box-shadow: 0 10px 24px rgba(7, 11, 44, 0.14);
       }
@@ -138,23 +104,9 @@
       margin: 0;
       line-height: 1.5;
     `,
-    cta: css`
-      margin-top: 45px;
-
-      @media (max-width: 1024px) {
-        margin-top: 40px;
-      }
-
-      @media (max-width: 767px) {
-        margin-top: 20px;
-      }
-    `,
   };
 
-  return () => {
-    const { campaign } = useRaisely();
-    const currencySymbol = getCurrencySymbol(campaign && campaign.currency);
-
+  return (props) => {
     return (
       <div className={styles.wrapper}>
         <h3 className={styles.heading}>{config.heading}</h3>
@@ -162,25 +114,15 @@
 
         <div className={styles.grid}>
           {config.goals.map((goal) => (
-            <a
-              key={goal.amount}
-              href={`${config.signupUrl}?${config.goalParam}=${goal.amount}`}
-              className={styles.card}
-            >
+            <div key={goal.amount} className={styles.card}>
               <p className={styles.amount}>
-                <span className={styles.symbol}>{currencySymbol}</span>
+                <span className={styles.symbol}>{config.currencySymbol}</span>
                 {goal.amount}
               </p>
               <h4 className={styles.title}>{goal.title}</h4>
               <p className={styles.text}>{goal.text}</p>
-            </a>
+            </div>
           ))}
-        </div>
-
-        <div className={styles.cta}>
-          <Button theme="cta" href={config.signupUrl}>
-            {config.ctaLabel}
-          </Button>
         </div>
       </div>
     );

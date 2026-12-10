@@ -306,7 +306,7 @@
                                                 "value": "Bring your employees together and show your support as an organisation"
                                             },
                                             "enableExerciseGoal": {
-                                                "value": false
+                                                "value": true
                                             },
                                             "exerciseTitle": {
                                                 "value": "Choose your activity goal"

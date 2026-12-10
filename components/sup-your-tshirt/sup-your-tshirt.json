@@ -1,0 +1,47 @@
+{
+    "fields": [
+        {
+            "id": "heading",
+            "type": "text",
+            "label": "Heading",
+            "default": "Get your People's T-shirt!"
+        },
+        {
+            "id": "intro",
+            "type": "textarea",
+            "label": "Intro text",
+            "default": "We've got some amazing rewards up for grabs as you fundraise to support people in need in our community!"
+        },
+        {
+            "id": "rewardAmount",
+            "type": "text",
+            "label": "Reward amount (number only, e.g. 99)",
+            "default": "99"
+        },
+        {
+            "id": "rewardText",
+            "type": "textarea",
+            "label": "Reward text (bold) — {amount} is replaced with the reward amount",
+            "default": "Raise {amount} and we'll send you a FREE People's T-shirt and welcome pack, so you can step up in style!"
+        },
+        {
+            "id": "outro",
+            "type": "textarea",
+            "label": "Closing text",
+            "default": "Every dollar you raise helps provide vital support to those who need it most. So get fundraising, earn your rewards and step up with purpose!"
+        },
+        {
+            "id": "buttonLabel",
+            "type": "text",
+            "label": "Button label",
+            "default": "Take the Challenge"
+        },
+        {
+            "id": "buttonLink",
+            "type": "text",
+            "label": "Button link",
+            "default": "/signup"
+        }
+    ],
+    "uuid": "3635a8b0-f485-11f1-8fb0-d39f59bcdf3a"
+}
