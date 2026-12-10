@@ -24,20 +24,23 @@
     heading: "How much will you raise?",
     subheading: "Choose a fundraising goal that you feel comfortable with",
     signupUrl: "/signup",
+    // Query parameter the signup form reads to preselect the fundraising goal
+    // (activity goal cards use "exerciseGoal"). Change here if it doesn't preselect.
+    goalParam: "goal",
     ctaLabel: "Take the Challenge",
     goals: [
       {
-        amount: 35,
+        amount: 150,
         title: "Getting Started",
-        text: "A great first step. Ask a few friends and family to sponsor your challenge.",
+        text: "A great first goal. Ask friends and family to sponsor your challenge.",
       },
       {
-        amount: 45,
+        amount: 300,
         title: "Stepping Up",
-        text: "Push a little further and share your page with your wider network.",
+        text: "Push further by sharing your page with colleagues and your wider network.",
       },
       {
-        amount: 55,
+        amount: 500,
         title: "Going the Distance",
         text: "Go all in and make an even bigger difference for people in need.",
       },
@@ -161,7 +164,7 @@
           {config.goals.map((goal) => (
             <a
               key={goal.amount}
-              href={config.signupUrl}
+              href={`${config.signupUrl}?${config.goalParam}=${goal.amount}`}
               className={styles.card}
             >
               <p className={styles.amount}>
